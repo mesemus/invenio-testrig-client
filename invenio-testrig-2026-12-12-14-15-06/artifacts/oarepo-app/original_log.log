@@ -1,0 +1,9 @@
+🚀 Starting services...
+  ✓ Services started
+ImportError while loading conftest '/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-app/original/tests/conftest.py'.
+tests/conftest.py:17: in <module>
+    from oarepo_communities.services.permissions.policy import CommunityPermissionPolicy
+E   ModuleNotFoundError: No module named 'oarepo_communities'
+🛑 Stopping services...
+  ✓ Services stopped
+❌ Tests failed!

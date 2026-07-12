@@ -1,0 +1,158 @@
+🚀 Starting services
+  ✓ Services started
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-rdm/original
+configfile: pyproject.toml
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+collected 176 items
+tests/test_check_fully_overridden.py .........                           [  5%]
+tests/test_datacite.py ::error file=workdir/tests/oarepo-rdm/original/tests/test_datacite.py,line=18::test_rights_fallback_to_other_language%0A%0AIndexError: list index out of range
+F
+                                                 [  5%]
+tests/test_delegating.py 
+                     [ 21%]
+tests/test_ext_finalize_app.py 
+                                         [ 21%]
+tests/test_extra_top_level_field.py 
+                                   [ 22%]
+tests/test_facets_config.py 
+                                        [ 25%]
+tests/test_info_component.py 
+                                           [ 26%]
+tests/test_invenio_index_init.py 
+                                       [ 26%]
+tests/test_mapping.py 
+                                                  [ 27%]
+tests/test_multiplexing_schema.py 
+                                  [ 30%]
+tests/test_parent_indexing.py 
+                                         [ 31%]
+tests/test_pid.py 
+                                                     [ 32%]
+tests/test_rdm_crud.py 
+                                           [ 36%]
+tests/test_resources.py 
+                                        [ 41%]
+tests/test_runtime_model.py 
+                                     [ 46%]
+tests/test_schema.py 
+                                                  [ 47%]
+tests/test_search.py 
+                                          [ 52%]
+tests/test_search_drafts.py 
+                                   [ 58%]
+tests/test_search_options.py 
+                                    [ 63%]
+tests/test_secret_links.py 
+                                             [ 63%]
+tests/test_service.py 
+                                            [ 67%]
+tests/test_service_tasks.py 
+                                         [ 69%]
+tests/test_sitemap.py 
+                                                 [ 71%]
+tests/test_ui/test_oai.py 
+                                      [ 76%]
+tests/test_ui/test_ui_components.py 
+         [ 92%]
+tests/test_ui/test_uploads_new.py 
+                                 [ 95%]
+tests/test_ui/test_views.py 
+                                     [100%]
+=================================== FAILURES ===================================
+____________________ test_rights_fallback_to_other_language ____________________
+app = <Flask 'invenio'>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x718818117850>
+    def test_rights_fallback_to_other_language(app, monkeypatch):
+        monkeypatch.setitem(app.config, "BABEL_DEFAULT_LOCALE", "cs")
+        obj = {"metadata": {"rights": [{"title": {"en": "Custom"}}, {"title": {}}, {"title": {"cs": "Vlastní"}}]}}
+>       rights = DataCite43Schema().get_rights(obj)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_datacite.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+oarepo_rdm/resources/records/datacite.py:35: in get_rights
+    result = super().get_rights(obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+venv/lib/python3.14/site-packages/invenio_rdm_records/resources/serializers/datacite/schema.py:565: in get_rights
+    "rights": gettext_from_dict(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+catalog = {}, locale = Locale('cs'), default_locale = 'cs'
+    def gettext_from_dict(catalog, locale, default_locale):
+        """Get translation string from a dictionary."""
+        # First try with negotiate_locale. Negotiate locale will not properly
+        # negotiate e.g "en" when the available locales are "en_GB" and "da", even
+        # though "en_GB" could be used
+        selected = negotiate_locale([str(locale)], catalog.keys())
+        if selected and selected in catalog:
+            return catalog[selected]
+        # In situations where negotiate locale doesn't work, we check if the
+        # language itself might be found
+        # Extract language keys only
+        catalog_langs = {Locale.parse(l).language: l for l in catalog}
+        if isinstance(locale, str):
+            locale = Locale.parse(locale)
+        if locale is not None and locale.language in catalog_langs:
+            # If primary language match, use that
+            catalog_key = catalog_langs[locale.language]
+            if catalog_key in catalog:
+                return catalog[catalog_key]
+        # If not, use default locale (must be defined it is defined)
+        # "en" is set as fallback language
+        out = catalog.get(str(default_locale)) or catalog.get("en")
+        if out:
+            return out
+        # if all other things didn't worked, we are here, the real and only last
+        # option, use the first element in the dictionary. this one here is only
+        # used to not break frontend
+>       return list(catalog.values())[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+venv/lib/python3.14/site-packages/marshmallow_utils/fields/babel.py:214: IndexError
+---------------------------- Captured stderr setup -----------------------------
+[2026-12-13 13:49:17,357] DEBUG in entrypoint: Loading config for entry point oarepo.initial_rdm_config
+[2026-12-13 13:49:17,357] DEBUG in entrypoint: Loading config for entry point marshmallow_i18n_messages.invenio_support
+[2026-12-13 13:49:17,357] DEBUG in entrypoint: Loading config for entry point oarepo_rdm.initial_config
+[2026-12-13 13:49:17,439] WARNING in ext: JSONSCHEMAS_HOST is set to localhost
+------------------------------ Captured log setup ------------------------------
+DEBUG    invenio:entrypoint.py:40 Loading config for entry point oarepo.initial_rdm_config
+DEBUG    invenio:entrypoint.py:40 Loading config for entry point marshmallow_i18n_messages.invenio_support
+DEBUG    invenio:entrypoint.py:40 Loading config for entry point oarepo_rdm.initial_config
+WARNING  invenio:ext.py:315 JSONSCHEMAS_HOST is set to localhost
+=============================== warnings summary ===============================
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-rdm/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead
+    super().__init__(**kwargs)
+venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+    warn(
+    self.init_app(app)
+    warnings.warn(
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-rdm/original/.venv/lib/python3.14/site-packages/flask_resources/serializers/base.py:52: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    self.object_schema = object_schema_cls(
+    warn(
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-rdm/original/.venv/lib/python3.14/site-packages/flask_resources/parsers/schema.py:57: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    super().__init__(**kwargs)
+    warn(
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-rdm/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:631: RemovedInMarshmallow4Warning: The `context` parameter is deprecated and will be removed in marshmallow 4.0. Use `contextvars.ContextVar` to pass context instead
+    self._schema = schema_class(
+    clear_context = _init_context(kwargs)
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+tests/test_ui/test_oai.py::test_list_records
+    clear_context = _init_context(kwargs)
+tests/test_ui/test_ui_components.py::test_create_page_contains_publication_date
+    self._catalog_config(self._catalog, self.app.jinja_env)
+tests/test_ui/test_ui_components.py::test_inject_parent_doi_on_draft_preview
+    warnings.warn(
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/oarepo-rdm/original_junit.xml -
+=========================== short test summary info ============================
+FAILED tests/test_datacite.py::test_rights_fallback_to_other_language - IndexError: list index out of range
+=========== 1 failed, 175 passed, 225 warnings in 447.11s (0:07:27) ============
+🛑 Stopping services
+  ✓ Services stopped
+❌ Tests failed!

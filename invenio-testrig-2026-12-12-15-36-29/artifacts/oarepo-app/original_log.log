@@ -1,0 +1,14 @@
+🚀 Starting services...
+  ✓ Services started
+Generating LALR tables
+WARNING: 2 shift/reduce conflicts
+WARNING: 2 reduce/reduce conflicts
+WARNING: reduce/reduce conflict in state 24 resolved using rule (phrase_or_possibly_negative_term -> PHRASE)
+WARNING: rejected rule (phrase_or_term -> PHRASE) in state 24
+ImportError while loading conftest '/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-app/original/tests/conftest.py'.
+tests/conftest.py:20: in <module>
+    from oarepo_app.config.config import IndividualWorkflow
+E   ModuleNotFoundError: No module named 'oarepo_app.config'
+🛑 Stopping services...
+  ✓ Services stopped
+❌ Tests failed!

@@ -1,0 +1,100 @@
+🚀 Starting services...
+  ✓ Services started
+time="2026-12-13T13:21:10Z" level=warning msg="/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-antivirus/original/tests/docker/docker-compose.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Image clamav/clamav:latest Pulling 
+ 47b96adbb587 Pulling fs layer 0B
+ 76fd1c55f46b Pulling fs layer 0B
+ e290372e9f12 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ 5dca4c5db2ee Pulling fs layer 0B
+ fd68540c027e Pulling fs layer 0B
+ da1aadf8758c Pulling fs layer 0B
+ 62dee34ab8ad Pulling fs layer 0B
+ c3edb834fa75 Download complete 0B
+ 76fd1c55f46b Download complete 0B
+ e290372e9f12 Download complete 0B
+ 5dca4c5db2ee Download complete 0B
+ 62dee34ab8ad Download complete 0B
+ fd68540c027e Downloading 9.437MB
+ da1aadf8758c Download complete 0B
+ adf7f77da5c5 Download complete 0B
+ 47b96adbb587 Downloading 8.389MB
+ 881fc932939e Download complete 0B
+ 881fc932939e Extracting 1B
+ fd68540c027e Downloading 28.31MB
+ 47b96adbb587 Downloading 28.31MB
+ 881fc932939e Extracting 1B
+ 47b96adbb587 Downloading 52.43MB
+ fd68540c027e Download complete 0B
+ 62dee34ab8ad Extracting 1B
+ 881fc932939e Pull complete 0B
+ 47b96adbb587 Downloading 76.55MB
+ 62dee34ab8ad Extracting 1B
+ 47b96adbb587 Downloading 104.9MB
+ 62dee34ab8ad Pull complete 0B
+ fd68540c027e Extracting 1B
+ 47b96adbb587 Download complete 0B
+ fd68540c027e Extracting 1B
+ fd68540c027e Extracting 1B
+ fd68540c027e Extracting 1B
+ 76fd1c55f46b Extracting 1B
+ fd68540c027e Pull complete 0B
+ 76fd1c55f46b Pull complete 0B
+ e290372e9f12 Pull complete 0B
+ 5dca4c5db2ee Pull complete 0B
+ da1aadf8758c Pull complete 0B
+ 47b96adbb587 Extracting 1B
+ 47b96adbb587 Extracting 1B
+ 47b96adbb587 Pull complete 0B
+ Image clamav/clamav:latest Pulled 
+ Network oarepo-antivirus_default Creating 
+ Network oarepo-antivirus_default Created 
+ Container clamav-server Creating 
+ Container clamav-server Created 
+ Container clamav-server Starting 
+ Container clamav-server Started 
+ Container clamav-server Waiting 
+ Container clamav-server Healthy 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-antivirus/original
+configfile: pyproject.toml
+plugins: github-actions-annotate-failures-0.4.3, platformdirs-4.14.10, Faker-40.69.0, invenio-4.1.1, isort-4.0.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, pycodestyle-2.5.0
+Generating LALR tables
+WARNING: 2 shift/reduce conflicts
+WARNING: 2 reduce/reduce conflicts
+WARNING: reduce/reduce conflict in state 24 resolved using rule (phrase_or_possibly_negative_term -> PHRASE)
+WARNING: rejected rule (phrase_or_term -> PHRASE) in state 24
+collected 23 items
+::warning file=workdir/tests/oarepo-antivirus/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py,line=1218::The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+::warning file=workdir/tests/oarepo-antivirus/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py,line=72::subject_nested is deprecated. Use subject_combined instead.
+
+tests/services/files/processors/test_antivirus_wrapper.py ..             [  8%]
+tests/services/files/processors/test_processor.py ......                 [ 34%]
+tests/test_cli.py ..                                                     [ 43%]
+tests/test_ext.py ..                                                     [ 52%]
+tests/test_notifications.py ..                                           [ 60%]
+tests/test_tasks.py .........                                            [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-antivirus/original/.venv/lib/python3.14/site-packages/marshmallow/fields.py:1218: RemovedInMarshmallow4Warning: The 'missing' argument to fields is deprecated. Use 'load_default' instead.
+    super().__init__(**kwargs)
+
+.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-antivirus/original/.venv/lib/python3.14/site-packages/invenio_rdm_records/services/facets.py:72: DeprecationWarning: subject_nested is deprecated. Use subject_combined instead.
+    warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/oarepo-antivirus/original_junit.xml -
+======================== 23 passed, 2 warnings in 9.28s ========================
+time="2026-12-13T13:21:40Z" level=warning msg="/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/oarepo-antivirus/original/tests/docker/docker-compose.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Container clamav-server Stopping 
+ Container clamav-server Stopped 
+ Container clamav-server Removing 
+ Container clamav-server Removed 
+ Network oarepo-antivirus_default Removing 
+ Network oarepo-antivirus_default Removed 
+🛑 Stopping services...
+  ✓ Services stopped
+✨ ✓ All tests passed!

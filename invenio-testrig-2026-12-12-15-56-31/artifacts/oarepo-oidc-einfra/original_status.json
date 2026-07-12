@@ -1,0 +1,58 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "oarepo-reference-repo",
+        "oarepo-invenio-typing-stubs"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "oarepo-.*"
+      ],
+      "install": [
+        "./run.sh",
+        "venv"
+      ],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "9.1.0",
+      "base": null,
+      "branch": "v9.1.0",
+      "commit": "1b1053aa9bcfd4e896b3735869ab696efaf3c6b0",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-oidc-einfra",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-oidc-einfra"
+    },
+    "unpatched_reference": {
+      "actual_version": "9.1.0",
+      "base": null,
+      "branch": null,
+      "commit": "1b1053aa9bcfd4e896b3735869ab696efaf3c6b0",
+      "commits_from_version": [],
+      "org": "oarepo",
+      "package": "oarepo-oidc-einfra",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-oidc-einfra"
+    }
+  },
+  "status": "success"
+}
