@@ -1,0 +1,2007 @@
+{
+  "_extra": {
+    "hooks": {}
+  },
+  "audit": true,
+  "debug": false,
+  "disable_codestyle_checks": false,
+  "env": {},
+  "github": [
+    {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "ccmm-.*"
+      ],
+      "install": [],
+      "org": "NRP-CZ",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    },
+    {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "oarepo-reference-repo",
+        "oarepo-invenio-typing-stubs"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "freeze": [],
+      "include": [
+        "oarepo-.*"
+      ],
+      "install": [],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": [
+        "./run.sh",
+        "test"
+      ]
+    }
+  ],
+  "name": "Invenio Testrig",
+  "packages": {
+    "aiobotocore": "2.26.0",
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aioitertools": "0.13.0",
+    "aiosignal": "1.4.0",
+    "alembic": "1.20.1",
+    "amqp": "5.4.2",
+    "aniso8601": "10.0.1",
+    "arrow": "1.4.0",
+    "asttokens": "3.0.2",
+    "attrs": "26.1.0",
+    "babel": "2.19.0",
+    "babel-edtf": "1.2.2",
+    "base32-lib": "1.1.1",
+    "beautifulsoup4": "4.15.0",
+    "bibtexparser": "1.4.4",
+    "billiard": "4.3.2",
+    "bleach": "6.4.0",
+    "blinker": "1.9.0",
+    "boto3": "1.41.5",
+    "botocore": "1.41.5",
+    "brotli": "1.2.1",
+    "brotlicffi": "1.2.1.0",
+    "build": "1.6.1",
+    "cachelib": "0.17.2",
+    "cachetools": "8.0.5",
+    "cairocffi": "1.7.1",
+    "cairosvg": "2.9.1",
+    "ccmm-invenio": "2.6.4",
+    "celery": "5.4.0",
+    "celery-types": "0.26.0",
+    "certifi": "2026.11.20",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.3",
+    "check-manifest": "0.51",
+    "citeproc-py": "0.13.1",
+    "citeproc-py-styles": "0.2.0+oarepo.1.apxcu7lc52dxrmsf",
+    "clamd": "1.0.2",
+    "click": "8.5.1",
+    "click-default-group": "1.2.4",
+    "click-didyoumean": "0.3.1",
+    "click-plugins": "1.1.1.2",
+    "click-repl": "0.4.1",
+    "colorama": "0.4.6",
+    "commonmeta-py": "0.323",
+    "commonmeta-schema": "1.0.14",
+    "counter-robots": "2025.11",
+    "coverage": "7.18.0",
+    "cryptography": "51.0.1",
+    "cssselect2": "0.10.1",
+    "datacite": "1.4.2",
+    "dateparser": "1.2.0",
+    "dcxml": "0.1.3",
+    "decorator": "5.3.2",
+    "deepmerge": "4.0.1",
+    "defusedxml": "0.7.1",
+    "deprecated": "3.0.1",
+    "dictdiffer": "0.10.0",
+    "dnspython": "2.9.2",
+    "docker-services-cli": "0.13.0",
+    "dojson": "1.7.1",
+    "dotenv": "0.9.9",
+    "edtf": "5.0.2",
+    "elementpath": "5.1.4",
+    "email-validator": "2.4.0",
+    "et-xmlfile": "2.0.0",
+    "events": "0.5",
+    "executing": "2.3.0",
+    "faker": "40.69.0",
+    "fastjsonschema": "2.22.3",
+    "flask": "3.1.3",
+    "flask-alembic": "3.1.1",
+    "flask-babel": "4.0.0",
+    "flask-caching": "2.5.1",
+    "flask-celeryext": "0.5.1",
+    "flask-collect-invenio": "1.4.1",
+    "flask-cors": "6.0.5",
+    "flask-debugtoolbar": "0.16.0",
+    "flask-gssapi": "1.5.0",
+    "flask-iiif": "2.1.0",
+    "flask-kvsession-invenio": "1.0.1",
+    "flask-limiter": "4.1.1",
+    "flask-login": "0.6.3",
+    "flask-mail": "0.9.1",
+    "flask-menu": "2.0.1",
+    "flask-oauthlib-invenio": "2.0.0",
+    "flask-principal": "0.4.0",
+    "flask-resources": "1.3.1",
+    "flask-restful": "0.3.10",
+    "flask-security-invenio": "4.2.5",
+    "flask-shell-ipython": "0.5.3",
+    "flask-sqlalchemy": "3.1.1",
+    "flask-talisman": "0.8.1",
+    "flask-webpackext": "2.1.1",
+    "flask-wtf": "1.3.0",
+    "fonttools": "4.69.1",
+    "frozendict": "2.5.1",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "ftfy": "6.3.1",
+    "furl": "2.1.4",
+    "future": "1.0.0",
+    "geographiclib": "2.1",
+    "geojson": "3.3.0",
+    "geopy": "2.5.0",
+    "github3-py": "4.0.1",
+    "graphlib": "0.9.5",
+    "greenlet": "3.5.6",
+    "gssapi": "1.12.0",
+    "h11": "0.16.0",
+    "html5lib": "1.1",
+    "httplink": "0.2.0",
+    "idna": "3.22",
+    "idutils": "1.7.2",
+    "importlib-metadata": "10.2.0",
+    "importlib-resources": "7.1.0",
+    "infinity": "1.5",
+    "iniconfig": "2.3.1",
+    "intervals": "0.9.2",
+    "invenio-access": "6.1.1",
+    "invenio-accounts": "8.3.2",
+    "invenio-administration": "6.1.1+oarepo.2.zpvs2xk2qjftphc5",
+    "invenio-app": "3.2.1",
+    "invenio-app-rdm": "14.0.7+oarepo.1.adcnbv2l2apgaiwe",
+    "invenio-assets": "4.2.10",
+    "invenio-audit-logs": "3.0.2",
+    "invenio-banners": "7.1.1",
+    "invenio-base": "2.4.1",
+    "invenio-cache": "3.0.2",
+    "invenio-celery": "2.2.1",
+    "invenio-checks": "10.2.1",
+    "invenio-collections": "9.1.1",
+    "invenio-communities": "28.3.0+oarepo.1.oitvifb6streehxk",
+    "invenio-config": "1.1.1",
+    "invenio-db": "2.7.1+oarepo.1.qijrpvzxccdjww27",
+    "invenio-drafts-resources": "10.1.1+oarepo.1.foxf5iwzq4gl6sye",
+    "invenio-files-rest": "5.1.1",
+    "invenio-formatter": "4.1.0",
+    "invenio-i18n": "3.6.0",
+    "invenio-indexer": "5.0.1",
+    "invenio-jobs": "10.1.2",
+    "invenio-jsonschemas": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt",
+    "invenio-logging": "4.3.1",
+    "invenio-mail": "2.3.2",
+    "invenio-notifications": "1.4.0+oarepo.3.nchd5zfc7333twv4",
+    "invenio-oaiserver": "5.1.2+oarepo.1.jcj22lcgefrmwuf6",
+    "invenio-oauth2server": "5.2.1",
+    "invenio-oauthclient": "8.1.1",
+    "invenio-pages": "9.1.1",
+    "invenio-pidstore": "3.1.1",
+    "invenio-previewer": "5.2.3",
+    "invenio-queues": "1.0.4",
+    "invenio-rdm-records": "32.3.3+oarepo.1.kvrfluopzdgqj7fd",
+    "invenio-records": "5.1.0",
+    "invenio-records-files": "3.0.2",
+    "invenio-records-permissions": "3.0.2",
+    "invenio-records-resources": "10.2.4+oarepo.1.qzhcziwljxt4qcp4",
+    "invenio-records-rest": "5.1.3",
+    "invenio-records-ui": "4.1.2",
+    "invenio-requests": "14.1.1+oarepo.1.aq2tlye7mxzugo2d",
+    "invenio-rest": "3.0.3",
+    "invenio-s3": "5.1.1",
+    "invenio-search": "3.1.4+oarepo.1.zrzylgs6ojaohn5r",
+    "invenio-search-ui": "4.3.1",
+    "invenio-sitemap": "1.0.1",
+    "invenio-stats": "6.2.0",
+    "invenio-theme": "4.9.0",
+    "invenio-userprofiles": "6.1.3",
+    "invenio-users-resources": "12.1.2",
+    "invenio-vocabularies": "13.1.2+oarepo.1.uaitwmxazuv62xk3",
+    "ipython": "9.19.1",
+    "ipython-pygments-lexers": "1.2.0",
+    "isbnlib": "3.10.14",
+    "isbnlib2": "3.11.26",
+    "isort": "10.0.0b3",
+    "itsdangerous": "2.2.0",
+    "jedi": "0.20.2",
+    "jinja2": "3.1.6",
+    "jinja2-simple-tags": "0.6.1",
+    "jinjax": "0.68",
+    "jmespath": "1.1.0",
+    "jsmin": "3.0.1",
+    "json5": "0.17.3",
+    "jsonpatch": "1.48",
+    "jsonpointer": "3.12",
+    "jsonref": "1.1.0",
+    "jsonresolver": "0.5.2",
+    "jsonschema": "4.26.0",
+    "jsonschema-rs": "0.65.0",
+    "jsonschema-specifications": "2025.9.1",
+    "jupyter-client": "8.10.0",
+    "jupyter-core": "5.9.1",
+    "jupyterlab-pygments": "0.3.0",
+    "kombu": "5.7.0",
+    "langcodes": "3.5.1",
+    "langdetect": "1.0.9",
+    "lazy-importer": "0.1.0",
+    "libpass": "1.9.6",
+    "limits": "5.8.0",
+    "luqum": "1.0.0",
+    "lxml": "6.2.1",
+    "lxml-html-clean": "0.4.7",
+    "mako": "1.4.3",
+    "markdown-it-py": "4.3.0",
+    "markupsafe": "3.0.4",
+    "marshmallow": "3.26.2",
+    "marshmallow-i18n-messages": "0.4.1",
+    "marshmallow-oneofschema": "3.2.0",
+    "marshmallow-utils": "0.15.4",
+    "matplotlib-inline": "0.2.2",
+    "maxminddb": "3.3.0",
+    "maxminddb-geolite2": "2018.703",
+    "mdurl": "0.1.2",
+    "mistune": "3.4.0",
+    "msgpack": "1.2.4",
+    "multidict": "6.9.1",
+    "mypy-extensions": "1.2.0",
+    "nameparser": "1.4.0",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.18.0",
+    "nbformat": "5.11.1",
+    "nh3": "0.2.22",
+    "numpy": "2.6.0rc1",
+    "oarepo": "14.2.8+2.rdm.14.0.7",
+    "oarepo-antivirus": "1.0.1",
+    "oarepo-app": "8.3.3",
+    "oarepo-ark": "1.0.0",
+    "oarepo-checks": "3.0.0",
+    "oarepo-communities": "14.0.0",
+    "oarepo-config": "3.1.1",
+    "oarepo-dashboard": "9.0.0",
+    "oarepo-doi": "8.0.1",
+    "oarepo-formats": "1.1.0",
+    "oarepo-glitchtip": "1.3.1",
+    "oarepo-invenio-typing-stubs": "0.1.47",
+    "oarepo-kerberos": "0.2.0",
+    "oarepo-model": "7.0.0",
+    "oarepo-oidc-einfra": "9.1.0",
+    "oarepo-previewer": "1.0.2",
+    "oarepo-rdm": "10.0.0",
+    "oarepo-reference-repo": "1.0.0",
+    "oarepo-related-resources": "7.0.0",
+    "oarepo-requests": "11.0.0",
+    "oarepo-runtime": "8.0.3",
+    "oarepo-theme": "7.0.0",
+    "oarepo-ui": "14.2.1",
+    "oarepo-vocabularies": "11.0.0",
+    "oarepo-workflows": "9.0.0",
+    "oauthlib": "4.0.1",
+    "openpyxl": "3.1.5",
+    "opensearch-dsl": "2.1.0",
+    "opensearch-py": "2.8.0",
+    "orcid": "1.0.3",
+    "ordered-set": "4.1.0",
+    "orderedmultidict": "1.0.2",
+    "outcome": "1.3.0.post0",
+    "packaging": "26.4",
+    "pandocfilters": "1.5.1",
+    "parso": "0.8.8",
+    "passlib": "1.9.6",
+    "pexpect": "4.9.0",
+    "pikepdf": "10.18.4",
+    "pillow": "13.0.0",
+    "platformdirs": "4.14.10",
+    "pluggy": "1.7.0",
+    "ply": "3.11",
+    "polib": "1.2.0",
+    "prompt-toolkit": "3.0.53",
+    "propcache": "0.5.4",
+    "psutil": "7.2.2",
+    "psycopg": "3.3.10",
+    "psycopg-binary": "3.3.10",
+    "psycopg2-binary": "2.9.13",
+    "ptyprocess": "0.7.0",
+    "pure-eval": "0.2.4",
+    "pycodestyle": "2.15.0",
+    "pycountry": "26.2.16",
+    "pycparser": "3.12",
+    "pydash": "6.0.2",
+    "pydocstyle": "6.3.0",
+    "pydyf": "0.13.0",
+    "pygelf": "0.4.3",
+    "pygments": "2.21.0",
+    "pygml": "0.3.2",
+    "pyjwt": "2.15.1",
+    "pyld": "3.3.0",
+    "pymysql": "1.2.4",
+    "pynpm": "0.3.2",
+    "pyparsing": "3.3.3",
+    "pyphen": "0.19.0",
+    "pyproj": "3.8.0",
+    "pyproject-hooks": "1.3.3",
+    "pysocks": "1.7.1",
+    "pytest": "8.4.2",
+    "pytest-cov": "7.1.0",
+    "pytest-flask": "1.3.0",
+    "pytest-github-actions-annotate-failures": "0.4.3",
+    "pytest-invenio": "4.1.1",
+    "pytest-isort": "4.0.0",
+    "pytest-pycodestyle": "2.5.0",
+    "pytest-pydocstyle": "2.4.0",
+    "python-dateutil": "2.9.0.post0",
+    "python-dotenv": "1.2.4",
+    "python-geoip": "1.2",
+    "python-slugify": "9.2.1",
+    "pytz": "2024.1",
+    "pywebpack": "2.4.0",
+    "pyyaml": "6.0.4",
+    "pyzmq": "27.3.0",
+    "rapidfuzz": "3.14.7",
+    "rdflib": "7.6.0",
+    "redis": "8.2.0",
+    "referencing": "0.37.0",
+    "regex": "2026.12.10",
+    "requests": "2.34.2",
+    "requests-oauthlib": "2.0.0",
+    "requests-toolbelt": "1.0.0",
+    "rfc3987": "1.3.8",
+    "rich": "15.0.0",
+    "rich-click": "1.9.9",
+    "rpds-py": "2026.9.1",
+    "s3fs": "2026.9.0",
+    "s3transfer": "0.15.0",
+    "saxonche": "13.1.1",
+    "selenium": "4.55.0",
+    "sentry-sdk": "2.78.0",
+    "setuptools": "81.0.0",
+    "shapely": "2.2.0",
+    "signposting": "0.9.9",
+    "simplejson": "4.3.0",
+    "simplekv": "0.14.1",
+    "six": "1.17.0",
+    "sniffio": "1.3.1",
+    "snowballstemmer": "2.2.0",
+    "sortedcontainers": "2.4.0",
+    "soupsieve": "4.1.4",
+    "sparqlwrapper": "2.0.0",
+    "speaklater": "1.3",
+    "sqlalchemy": "2.0.59",
+    "sqlalchemy-continuum": "1.5.2",
+    "sqlalchemy-utils": "0.41.2",
+    "stack-data": "0.6.3",
+    "text-unidecode": "1.3",
+    "tinycss2": "1.5.1",
+    "tinyhtml5": "2.1.0",
+    "tornado": "6.6.2",
+    "tqdm": "4.70.1",
+    "traitlets": "5.16.1",
+    "trio": "0.35.0",
+    "trio-websocket": "0.12.2",
+    "turbohtml": "1.16.5",
+    "types-python-dateutil": "2.9.0.20261122",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "tzlocal": "5.4.5",
+    "ua-parser": "1.0.2",
+    "ua-parser-builtins": "202610",
+    "uritemplate": "4.2.0",
+    "uritools": "7.0.3",
+    "urllib3": "2.8.0",
+    "urnparse": "0.2.2",
+    "uwsgi": "2.0.31",
+    "uwsgi-tools": "1.1.1",
+    "uwsgitop": "0.12",
+    "validators": "0.36.0",
+    "vine": "5.1.0",
+    "wand": "0.6.13",
+    "watchdog": "7.1.1",
+    "wcwidth": "0.9.6",
+    "weasyprint": "70.0",
+    "webargs": "8.7.1",
+    "webencodings": "0.6.1",
+    "websocket-client": "1.9.2",
+    "werkzeug": "3.1.9",
+    "wrapt": "1.17.3",
+    "wsproto": "1.3.2",
+    "wtforms": "3.3.2",
+    "wtforms-alchemy": "0.19.1",
+    "wtforms-components": "0.12.0",
+    "xmlschema": "4.3.2",
+    "xmltodict": "0.12.0",
+    "yarl": "1.25.1",
+    "zipp": "4.1.2",
+    "zipstream-ng": "1.9.3",
+    "zopfli": "0.4.3",
+    "zstandard": "0.26.0",
+    "zxcvbn": "4.5.0"
+  },
+  "patch_mode": "upstream",
+  "patches": [],
+  "python_version": "3.14",
+  "seed_repository": {
+    "_extra": {},
+    "e2e": null,
+    "git": {
+      "actual_version": null,
+      "base": null,
+      "branch": "v14.0",
+      "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+      "commits_from_version": [
+        "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+        "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+        "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+        "01297b5c9b630fc03e398f991ee2711fc71778bf"
+      ],
+      "org": "oarepo",
+      "package": "oarepo-reference-repo",
+      "pr": null,
+      "pr_info": null,
+      "repo": "oarepo-reference-repo"
+    },
+    "install": null,
+    "test": []
+  },
+  "slow_test_splitting": true,
+  "started_at": "2026-12-12T13:49:17.538462+00:00",
+  "test_mode": "stop-on-success",
+  "test_scope": "all",
+  "test_timeout": 90,
+  "tested_packages": {
+    "ccmm-invenio": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "ccmm-.*"
+        ],
+        "install": [],
+        "org": "NRP-CZ",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "2.6.4",
+        "base": null,
+        "branch": "v2.6.4",
+        "commit": "01da98231fba0db2744ba582d4fd40a9edff51dc",
+        "commits_from_version": [],
+        "org": "NRP-CZ",
+        "package": "ccmm-invenio",
+        "pr": null,
+        "pr_info": null,
+        "repo": "ccmm-invenio"
+      },
+      "unpatched_reference": {
+        "actual_version": "3.0.0a2",
+        "base": null,
+        "branch": null,
+        "commit": "c051c171d7ce4f22138de9c2be3ec64f4114d93e",
+        "commits_from_version": [
+          "c051c171d7ce4f22138de9c2be3ec64f4114d93e"
+        ],
+        "org": "NRP-CZ",
+        "package": "ccmm-invenio",
+        "pr": null,
+        "pr_info": null,
+        "repo": "ccmm-invenio"
+      }
+    },
+    "oarepo-antivirus": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.1",
+        "base": null,
+        "branch": "v1.0.1",
+        "commit": "2bc0724e504732a3e0a740b03bafcb21bd08d80a",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-antivirus",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-antivirus"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "f579ade7000b081c8b4a5068b60f00db43c79dec",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-antivirus",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-antivirus"
+      }
+    },
+    "oarepo-app": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "14.1.1.1",
+        "base": null,
+        "branch": null,
+        "commit": "e1096ae3a21d222c01fbef1c3ea1e52a955f1754",
+        "commits_from_version": [
+          "1326fc82eec3b2353ba3e6e180842f3cc4ee270d",
+          "8844857563e44dd306868023d505dc9a813f8e3c",
+          "fbc90f5d3b6bc10e7eb1cf8fe47af3321d5404b9",
+          "ddb345375b9b41d2b62b5da347e92eb011db9caf",
+          "a41cb72757dec3be81a0a99b6d278c6e18b8b07d",
+          "5c833100175befa0ae14f0698b33819f33711efc",
+          "65794561ca8e258ea9816791aa7c174439ad94f0",
+          "63f1072f2d7947c1bd5c839abdd012da668cee58",
+          "9596ad51a2ec8acb729bfe02c2fa33f1f44e338d",
+          "851e4981349df3ba860167b8b1ea35876fbb1b44",
+          "9e2b4d86a8d146bc522d8444c2edcbcaeebb088c",
+          "17516775505a55d7572f56a8f9c79cd655423ff2",
+          "5817aa704d4dbb1a904784094865ac21b5f76710",
+          "eef3a6a2b04398ce327fe71367e697d1c348b507",
+          "96842e1de4b18e1f99c2e073fbfc763794635346",
+          "b51d103ed3a0fef37bc415baa039269c9d8bb12f",
+          "296f4d46eaa806dc7dd3b06be173b1e16862c3d0",
+          "01074640f62e76ff654681b12e1a2bd6c796b6c9",
+          "ff8d2dbaf682fdce57d186419452ba0ec6215bf1",
+          "e24a396c14077ae39cb66a44b61a25d5654f005f",
+          "735ce64e8293eda366417ee6c919b4bcc93cd923",
+          "249a60bec0a742af6679f3aedf8c8e202dc99ccf",
+          "5ae5dcae78ba25bceebf7836568bafa456886232",
+          "e9a9bc165c30f7eb04e4260bcae3cc46567d740d",
+          "96a87ee012f6e360cbee16ae5a7e066031687cac",
+          "722ed07404da235829942fc0d612dbc7bffb559a",
+          "7c5138bcbb521ecde1774e971236911c926559c0",
+          "7c6d5196b02d3a652a6b6650dfcf7f5e0826a67c",
+          "5b1a7465c8b145acac0218c2c031c24c10503d1a",
+          "3197ec35a28333f67039e20d660b8d6eb5797282",
+          "cd111d628e9bd447d9c233675c13a986517831b8",
+          "7098c1f980b3c7d4027cc12085accab811770af9",
+          "a1a1382b22699a697496d506eeeea06e58e705c8",
+          "d7f187e38efba511b41d61371eef03c83c773918",
+          "077a92c0acb4f9c0089a2ad30b81a3d10a13bad6",
+          "4ba1bd3f4e6e34106d9fe1a98050588e6d69513f",
+          "e6eea440860fb057e97c28b4f6b5e8a086b920ac",
+          "f55acfc1cf3ec2ee0a0674a67a210dcdf6499461",
+          "6bc4a4c97613d66b89a2e884760987fb5d8def24",
+          "a0d15940b05342153da0fdea5b02160362e2876b",
+          "c02793eb77cdf1f96cdd33bcd3d505232a616efc",
+          "13226aa01f0f7501f2b119a21758981d61f74704",
+          "d5503f82a75c8d705ba53edff6c2f643aa898eda",
+          "5b72472203375dcba6a823d9681690c2df21abb4",
+          "dcf1ade367340e919a7f71686b3f7e43efd4f2d3",
+          "640f9152d46ac350397f25700b4a4d5ff31cb25d",
+          "b0da5c7eb24c34d39011ae0cab64b6efc2cf3fe6",
+          "59d8eb617b9f4e01bbd95108f1da2f4c64c9f9d6",
+          "29b083bbf2e1def49a47f188505186cb9786fd6a",
+          "e1f08e580feefb770c74514134c2aa2e353b925e",
+          "9a7ac851c7ddc2dcf308f8fe24b0bfecea58b144",
+          "f7265b33c9b29fc5c9205ff7ae09d6abb212cf7c",
+          "c64650c1488bdd86ba19bca5470d5a970a53bfb0",
+          "e8fc91b58833f4fd71d5cdffd2c14b134759106d",
+          "6066f09d3b5cf00aef37ebe8e48cc501724f7c95",
+          "4d18c31bdbd50c5268a8e8c24b915d58b2606957",
+          "b05e22629cd41e328c41ed76eee57da72937c8cb",
+          "ff228412af75ee427d9e2310c2a868cd417c39d8",
+          "36b3e88e6bf99ec7a7d8525c10494b9f3e90a3cc",
+          "976c0985b14adbaf2390489b546307501ad8d930",
+          "9acb5f3c5a3b93fbb72105c15a094e637ef6348e",
+          "7f7466943d59e383561c06d3e1890ac74fc0ce0b",
+          "1f19c3b21484b777a13a7be94eeb9bef0bdb64b3",
+          "688452956f3bc152539023ba6b561153566271d6",
+          "0c92bc30347f1da97a112f575493298884a00250",
+          "e6070dcb64b66eadf79ff90b69c4c528f4f40341",
+          "2fcd369165041b6518613c9c98c79d2b661bcbf8",
+          "d549c56976ace283a017afd341124570c9aa2498",
+          "13d65ebe8f54d9e88384a54cd350bb0e5aa84b28",
+          "993863bc75ec91961f8bd8d893a5b3f13806d13c",
+          "09f559516348a2a16f11a4777be9ddd5fcc7e64b",
+          "1139af9d0307e0fd5027cb953952b4bd2241490a",
+          "5a3dd54643fbc1ec7238ddf49483522685494001",
+          "ed49682417aeb3e31a09762d79ffda8dbb516acf",
+          "205f432e39a4f93efc0f19f4be3e401280deef12",
+          "84ca124f42a83bd220626a6426bad4fdb591344b",
+          "f559d91e101d9480bdef00acf8e84da869c47b26",
+          "fc00b69dc22b12085f2364b8a85d5ebc5d0fd4b0",
+          "87391ed6f56d0e675379b3440dbdacf409294ee5",
+          "3546a4018c2e82ce3feb8147d837bdb6e08fe158",
+          "cb86ebf970ed4e035530729d3505ec9fcaddd9b1",
+          "7c7a061c50f7721bbe0e37fec7e4345c68280652",
+          "9073e8fa14c3ed06416073c2e41cae84182c8c52",
+          "59276cb6d3a6d62648ad6c9edee34b7aea40ce39",
+          "8bbb5bc724f71b8b82b56fc5a0cd48e1a8b6dbb8",
+          "c14892996a473bc89b54d6ec83eba3dd7c617c3b",
+          "12f637a03fe2d0450bc07e72440ffd705034dfa8",
+          "c544a924103d1433b1666ef4fb523e7782f99f3c",
+          "e86851f7e298eaf53a7537bd9eacb5140404365e",
+          "b29ac4205757c8f91e68d019b0ecc4e2e97dc8de",
+          "2a97b7ea031dfb6fb4812497e4b9686319558bb9",
+          "0bc56d62f7254e054599a83c95492e9922a37f54",
+          "f03bcd8c634e00e72491546ad3e12278aafeb052",
+          "0b7c4a6b3b39c1e4a5ed185dae990a3e7de3bbf3",
+          "9fd1bb86d97bdd9a612aa20b3ffec2b5acde46c2",
+          "5611961445198c767357e33df4816fe3e03f0934",
+          "5150331c10371dfa5013616814e2c6ae319b1a0b",
+          "f2d5a90caf8ef7fa129ad17f71409984ac1726f4",
+          "5d9b3fc44308623296b17c88c6559d6694612b2c",
+          "7e5fdf8bcf68a47f6c670cb133a85c0ec3d348b0",
+          "81ddaf11d9a278d4d3efc7a80c5d215dc26c8456",
+          "fc3334b75b1a17beea482d5dfbbf11c04ab85b86",
+          "3f9b02accd3a528b766f789f49abe602a701fbb8",
+          "5ba7db6e9fe66c0914e571bfdb00e04d98ab4e3c",
+          "73c8b60fa63bcae8bd08525b9c006bc11b232cb8",
+          "c957d9e23c1fd34bd0b7d86a8f1cc7c9468333e1",
+          "3779ac82ffaf5bd760ab365f37acd29f2c644d5e",
+          "a74196891cb47fe9f784b76e8f825e1e57b40077",
+          "e0d97f331b885af34710586ea835b7b0b2ec8d47",
+          "128cc9087bec6f8811ead78dab74af5948fff172",
+          "d8370acbb963f1a54e140c184b806b51177bcad3",
+          "2056846c2cce3d204a86f1650692a5ba3f7de964",
+          "c6f850588fbee8b7087f09190c1da379b420cfcc",
+          "cbd34220c536bb7b136f1f06f941e690f8fb406a",
+          "9e6bf5acbc071e02589fbbaeebcf52af167ef43d",
+          "b00217a8274aa9f1bafbf90e1fdaef803bf5091e",
+          "8b657fb2a0b1e07e97aeb673206e2e6686cfb6fe",
+          "75f6b51ad68028a54d5dd125b67b5ec53035e8d2",
+          "1160668771dbd2bad9b599977e208cb534617265",
+          "2adbf025b8647ea301a195b90816b5e82a2e768d",
+          "e2e8d218e438087db8e50442a65e171ee84a74b9",
+          "c79d3c4d35af8ea99531179fc45b4a0cfc865ea3",
+          "9aa4f44c5d5514fe8da87e6da15012e11815662a",
+          "03aa33bc6b6efdb1c8a38534e86d166de0429bc4",
+          "ac609113a6e0b2eef51c668d368d5494da69b0f1",
+          "185288fd4d30f7dacc48c3ebd84114bda7242a41",
+          "7dd26791f9eecceebb9f6eda1f123b218e03528e",
+          "bf65fc4f9673331e2fced4ad7eaa9438b6062f63",
+          "16c508095bc51a8ec9dbe496ebe4a55a537ec6a2",
+          "212eb9d584d066a7d57b7b91e716ef1b1e1d3312",
+          "6cc5312672811b21c3d15c3ba60e08db5d89e9f9",
+          "6cd27ffcdcc95b86170394d7ef8867b5bd3f61f1",
+          "593edf8a046cde01ae1a2bccc05d336768a66ab0",
+          "7efc13b6e8bdf4fad9bd718cca60b2a5d84b26a6",
+          "88b2309e8f23e0cead9857d9d2921ed7157554b8",
+          "d7318ed23b0eb44d88b9deb6fd8109134f679b9a",
+          "783d543e1c98514d6c7382e473d734efede977ee",
+          "fdd124b7101a8cafe685670822aa5dcfacb2fede",
+          "0eb5f297cbf020eb4f9d926617a41f3fd228240b",
+          "40a44f60f04709d63e39d00ec97e5aa3d9b6a5e1",
+          "210e8a449a62e658102f2b180ce7a065c29b3d01",
+          "9d598f21b78c4299fa4677a0f6fbc72205b4dedc",
+          "2f9303e53581af5c720526f78b4c87ea3618a301",
+          "e7384a08b17debd34a823f9c5301b4ac94f09f37",
+          "539e4e0861df80ba42178bb2f24715e6c586ffda",
+          "c198ad1bb53e08ecdc99f69200aca437cf74ceed",
+          "e06c406e16c0a19e55314a7dfac4f041ba71d63c",
+          "dcd4eb8a7433fa8a7141b24b4cd2d8a29d3c66b8",
+          "0671bd618a5cc3c97da8b1a89e8a2296363b9c89",
+          "c28e9671f615e7ee6269eadb317578a9b364b672",
+          "0f492ddc89fa7600e9e49acce2cdc27aed9a2e8f",
+          "cf34454ac35f22ceacc7a021f092ec7c5b75ca6e",
+          "06e69e8ed07c7f15900098d878a61bb381f9b84e",
+          "7eb1f2b17959d916ea49a53fd8b3a20dfaf5f7cb",
+          "6228863cde7767478a9cdf0ddc2284bc586df0f9",
+          "b7da3fe57d2ec6be479f6b243d17e218934cf5d8",
+          "4aa576ae2b8c78feae351dbd6c59ba468a2bd5a6",
+          "8a31edcba6897196b2f319d9ceaf255559d6a7c0",
+          "52f60cb66964c7c6809c864d979615220490165b",
+          "eff3820d4304220b10ea7182fd4b3ace3035a259",
+          "fb1dbbb0738f1679f41c8ac2e68d9f4523adb421",
+          "95eb7887d746a7f60d5733e2bdb1f18c355e7517",
+          "548732ee31a581b4735253ca529ea35815cb2d6f",
+          "f7a1641e928609f08d8985e6a1b59307d7fc02cc",
+          "38b969bc78022f048d75477b547f3f8631cd7001",
+          "e1096ae3a21d222c01fbef1c3ea1e52a955f1754"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-app",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-app"
+      },
+      "unpatched_reference": {
+        "actual_version": "14.1.1.1",
+        "base": null,
+        "branch": null,
+        "commit": "e1096ae3a21d222c01fbef1c3ea1e52a955f1754",
+        "commits_from_version": [
+          "1326fc82eec3b2353ba3e6e180842f3cc4ee270d",
+          "8844857563e44dd306868023d505dc9a813f8e3c",
+          "fbc90f5d3b6bc10e7eb1cf8fe47af3321d5404b9",
+          "ddb345375b9b41d2b62b5da347e92eb011db9caf",
+          "a41cb72757dec3be81a0a99b6d278c6e18b8b07d",
+          "5c833100175befa0ae14f0698b33819f33711efc",
+          "65794561ca8e258ea9816791aa7c174439ad94f0",
+          "63f1072f2d7947c1bd5c839abdd012da668cee58",
+          "9596ad51a2ec8acb729bfe02c2fa33f1f44e338d",
+          "851e4981349df3ba860167b8b1ea35876fbb1b44",
+          "9e2b4d86a8d146bc522d8444c2edcbcaeebb088c",
+          "17516775505a55d7572f56a8f9c79cd655423ff2",
+          "5817aa704d4dbb1a904784094865ac21b5f76710",
+          "eef3a6a2b04398ce327fe71367e697d1c348b507",
+          "96842e1de4b18e1f99c2e073fbfc763794635346",
+          "b51d103ed3a0fef37bc415baa039269c9d8bb12f",
+          "296f4d46eaa806dc7dd3b06be173b1e16862c3d0",
+          "01074640f62e76ff654681b12e1a2bd6c796b6c9",
+          "ff8d2dbaf682fdce57d186419452ba0ec6215bf1",
+          "e24a396c14077ae39cb66a44b61a25d5654f005f",
+          "735ce64e8293eda366417ee6c919b4bcc93cd923",
+          "249a60bec0a742af6679f3aedf8c8e202dc99ccf",
+          "5ae5dcae78ba25bceebf7836568bafa456886232",
+          "e9a9bc165c30f7eb04e4260bcae3cc46567d740d",
+          "96a87ee012f6e360cbee16ae5a7e066031687cac",
+          "722ed07404da235829942fc0d612dbc7bffb559a",
+          "7c5138bcbb521ecde1774e971236911c926559c0",
+          "7c6d5196b02d3a652a6b6650dfcf7f5e0826a67c",
+          "5b1a7465c8b145acac0218c2c031c24c10503d1a",
+          "3197ec35a28333f67039e20d660b8d6eb5797282",
+          "cd111d628e9bd447d9c233675c13a986517831b8",
+          "7098c1f980b3c7d4027cc12085accab811770af9",
+          "a1a1382b22699a697496d506eeeea06e58e705c8",
+          "d7f187e38efba511b41d61371eef03c83c773918",
+          "077a92c0acb4f9c0089a2ad30b81a3d10a13bad6",
+          "4ba1bd3f4e6e34106d9fe1a98050588e6d69513f",
+          "e6eea440860fb057e97c28b4f6b5e8a086b920ac",
+          "f55acfc1cf3ec2ee0a0674a67a210dcdf6499461",
+          "6bc4a4c97613d66b89a2e884760987fb5d8def24",
+          "a0d15940b05342153da0fdea5b02160362e2876b",
+          "c02793eb77cdf1f96cdd33bcd3d505232a616efc",
+          "13226aa01f0f7501f2b119a21758981d61f74704",
+          "d5503f82a75c8d705ba53edff6c2f643aa898eda",
+          "5b72472203375dcba6a823d9681690c2df21abb4",
+          "dcf1ade367340e919a7f71686b3f7e43efd4f2d3",
+          "640f9152d46ac350397f25700b4a4d5ff31cb25d",
+          "b0da5c7eb24c34d39011ae0cab64b6efc2cf3fe6",
+          "59d8eb617b9f4e01bbd95108f1da2f4c64c9f9d6",
+          "29b083bbf2e1def49a47f188505186cb9786fd6a",
+          "e1f08e580feefb770c74514134c2aa2e353b925e",
+          "9a7ac851c7ddc2dcf308f8fe24b0bfecea58b144",
+          "f7265b33c9b29fc5c9205ff7ae09d6abb212cf7c",
+          "c64650c1488bdd86ba19bca5470d5a970a53bfb0",
+          "e8fc91b58833f4fd71d5cdffd2c14b134759106d",
+          "6066f09d3b5cf00aef37ebe8e48cc501724f7c95",
+          "4d18c31bdbd50c5268a8e8c24b915d58b2606957",
+          "b05e22629cd41e328c41ed76eee57da72937c8cb",
+          "ff228412af75ee427d9e2310c2a868cd417c39d8",
+          "36b3e88e6bf99ec7a7d8525c10494b9f3e90a3cc",
+          "976c0985b14adbaf2390489b546307501ad8d930",
+          "9acb5f3c5a3b93fbb72105c15a094e637ef6348e",
+          "7f7466943d59e383561c06d3e1890ac74fc0ce0b",
+          "1f19c3b21484b777a13a7be94eeb9bef0bdb64b3",
+          "688452956f3bc152539023ba6b561153566271d6",
+          "0c92bc30347f1da97a112f575493298884a00250",
+          "e6070dcb64b66eadf79ff90b69c4c528f4f40341",
+          "2fcd369165041b6518613c9c98c79d2b661bcbf8",
+          "d549c56976ace283a017afd341124570c9aa2498",
+          "13d65ebe8f54d9e88384a54cd350bb0e5aa84b28",
+          "993863bc75ec91961f8bd8d893a5b3f13806d13c",
+          "09f559516348a2a16f11a4777be9ddd5fcc7e64b",
+          "1139af9d0307e0fd5027cb953952b4bd2241490a",
+          "5a3dd54643fbc1ec7238ddf49483522685494001",
+          "ed49682417aeb3e31a09762d79ffda8dbb516acf",
+          "205f432e39a4f93efc0f19f4be3e401280deef12",
+          "84ca124f42a83bd220626a6426bad4fdb591344b",
+          "f559d91e101d9480bdef00acf8e84da869c47b26",
+          "fc00b69dc22b12085f2364b8a85d5ebc5d0fd4b0",
+          "87391ed6f56d0e675379b3440dbdacf409294ee5",
+          "3546a4018c2e82ce3feb8147d837bdb6e08fe158",
+          "cb86ebf970ed4e035530729d3505ec9fcaddd9b1",
+          "7c7a061c50f7721bbe0e37fec7e4345c68280652",
+          "9073e8fa14c3ed06416073c2e41cae84182c8c52",
+          "59276cb6d3a6d62648ad6c9edee34b7aea40ce39",
+          "8bbb5bc724f71b8b82b56fc5a0cd48e1a8b6dbb8",
+          "c14892996a473bc89b54d6ec83eba3dd7c617c3b",
+          "12f637a03fe2d0450bc07e72440ffd705034dfa8",
+          "c544a924103d1433b1666ef4fb523e7782f99f3c",
+          "e86851f7e298eaf53a7537bd9eacb5140404365e",
+          "b29ac4205757c8f91e68d019b0ecc4e2e97dc8de",
+          "2a97b7ea031dfb6fb4812497e4b9686319558bb9",
+          "0bc56d62f7254e054599a83c95492e9922a37f54",
+          "f03bcd8c634e00e72491546ad3e12278aafeb052",
+          "0b7c4a6b3b39c1e4a5ed185dae990a3e7de3bbf3",
+          "9fd1bb86d97bdd9a612aa20b3ffec2b5acde46c2",
+          "5611961445198c767357e33df4816fe3e03f0934",
+          "5150331c10371dfa5013616814e2c6ae319b1a0b",
+          "f2d5a90caf8ef7fa129ad17f71409984ac1726f4",
+          "5d9b3fc44308623296b17c88c6559d6694612b2c",
+          "7e5fdf8bcf68a47f6c670cb133a85c0ec3d348b0",
+          "81ddaf11d9a278d4d3efc7a80c5d215dc26c8456",
+          "fc3334b75b1a17beea482d5dfbbf11c04ab85b86",
+          "3f9b02accd3a528b766f789f49abe602a701fbb8",
+          "5ba7db6e9fe66c0914e571bfdb00e04d98ab4e3c",
+          "73c8b60fa63bcae8bd08525b9c006bc11b232cb8",
+          "c957d9e23c1fd34bd0b7d86a8f1cc7c9468333e1",
+          "3779ac82ffaf5bd760ab365f37acd29f2c644d5e",
+          "a74196891cb47fe9f784b76e8f825e1e57b40077",
+          "e0d97f331b885af34710586ea835b7b0b2ec8d47",
+          "128cc9087bec6f8811ead78dab74af5948fff172",
+          "d8370acbb963f1a54e140c184b806b51177bcad3",
+          "2056846c2cce3d204a86f1650692a5ba3f7de964",
+          "c6f850588fbee8b7087f09190c1da379b420cfcc",
+          "cbd34220c536bb7b136f1f06f941e690f8fb406a",
+          "9e6bf5acbc071e02589fbbaeebcf52af167ef43d",
+          "b00217a8274aa9f1bafbf90e1fdaef803bf5091e",
+          "8b657fb2a0b1e07e97aeb673206e2e6686cfb6fe",
+          "75f6b51ad68028a54d5dd125b67b5ec53035e8d2",
+          "1160668771dbd2bad9b599977e208cb534617265",
+          "2adbf025b8647ea301a195b90816b5e82a2e768d",
+          "e2e8d218e438087db8e50442a65e171ee84a74b9",
+          "c79d3c4d35af8ea99531179fc45b4a0cfc865ea3",
+          "9aa4f44c5d5514fe8da87e6da15012e11815662a",
+          "03aa33bc6b6efdb1c8a38534e86d166de0429bc4",
+          "ac609113a6e0b2eef51c668d368d5494da69b0f1",
+          "185288fd4d30f7dacc48c3ebd84114bda7242a41",
+          "7dd26791f9eecceebb9f6eda1f123b218e03528e",
+          "bf65fc4f9673331e2fced4ad7eaa9438b6062f63",
+          "16c508095bc51a8ec9dbe496ebe4a55a537ec6a2",
+          "212eb9d584d066a7d57b7b91e716ef1b1e1d3312",
+          "6cc5312672811b21c3d15c3ba60e08db5d89e9f9",
+          "6cd27ffcdcc95b86170394d7ef8867b5bd3f61f1",
+          "593edf8a046cde01ae1a2bccc05d336768a66ab0",
+          "7efc13b6e8bdf4fad9bd718cca60b2a5d84b26a6",
+          "88b2309e8f23e0cead9857d9d2921ed7157554b8",
+          "d7318ed23b0eb44d88b9deb6fd8109134f679b9a",
+          "783d543e1c98514d6c7382e473d734efede977ee",
+          "fdd124b7101a8cafe685670822aa5dcfacb2fede",
+          "0eb5f297cbf020eb4f9d926617a41f3fd228240b",
+          "40a44f60f04709d63e39d00ec97e5aa3d9b6a5e1",
+          "210e8a449a62e658102f2b180ce7a065c29b3d01",
+          "9d598f21b78c4299fa4677a0f6fbc72205b4dedc",
+          "2f9303e53581af5c720526f78b4c87ea3618a301",
+          "e7384a08b17debd34a823f9c5301b4ac94f09f37",
+          "539e4e0861df80ba42178bb2f24715e6c586ffda",
+          "c198ad1bb53e08ecdc99f69200aca437cf74ceed",
+          "e06c406e16c0a19e55314a7dfac4f041ba71d63c",
+          "dcd4eb8a7433fa8a7141b24b4cd2d8a29d3c66b8",
+          "0671bd618a5cc3c97da8b1a89e8a2296363b9c89",
+          "c28e9671f615e7ee6269eadb317578a9b364b672",
+          "0f492ddc89fa7600e9e49acce2cdc27aed9a2e8f",
+          "cf34454ac35f22ceacc7a021f092ec7c5b75ca6e",
+          "06e69e8ed07c7f15900098d878a61bb381f9b84e",
+          "7eb1f2b17959d916ea49a53fd8b3a20dfaf5f7cb",
+          "6228863cde7767478a9cdf0ddc2284bc586df0f9",
+          "b7da3fe57d2ec6be479f6b243d17e218934cf5d8",
+          "4aa576ae2b8c78feae351dbd6c59ba468a2bd5a6",
+          "8a31edcba6897196b2f319d9ceaf255559d6a7c0",
+          "52f60cb66964c7c6809c864d979615220490165b",
+          "eff3820d4304220b10ea7182fd4b3ace3035a259",
+          "fb1dbbb0738f1679f41c8ac2e68d9f4523adb421",
+          "95eb7887d746a7f60d5733e2bdb1f18c355e7517",
+          "548732ee31a581b4735253ca529ea35815cb2d6f",
+          "f7a1641e928609f08d8985e6a1b59307d7fc02cc",
+          "38b969bc78022f048d75477b547f3f8631cd7001",
+          "e1096ae3a21d222c01fbef1c3ea1e52a955f1754"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-app",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-app"
+      }
+    },
+    "oarepo-ark": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.0",
+        "base": null,
+        "branch": "v1.0.0",
+        "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ark",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ark"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "62142950f532ef3fd056a58465a190185d5a6e4c",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ark",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ark"
+      }
+    },
+    "oarepo-checks": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "3.0.0",
+        "base": null,
+        "branch": "v3.0.0",
+        "commit": "90144a26fe34d313b03646fca8ccc1b345938633",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-checks",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-checks"
+      },
+      "unpatched_reference": {
+        "actual_version": "4.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "9405d846063ea046f69c33094f487b7f1a0834d4",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-checks",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-checks"
+      }
+    },
+    "oarepo-communities": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "14.0.0",
+        "base": null,
+        "branch": "v14.0.0",
+        "commit": "99e031cf60ed2c6e5bc0665967aceadedc7c7714",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-communities",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-communities"
+      },
+      "unpatched_reference": {
+        "actual_version": "15.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "8aa11ef90af6c56b494bc59e45dfb20932ccf869",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-communities",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-communities"
+      }
+    },
+    "oarepo-config": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "3.1.1",
+        "base": null,
+        "branch": "v3.1.1",
+        "commit": "52793e8b678c85f412a2c3c7cf547641b0313c4a",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-config",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-config"
+      },
+      "unpatched_reference": {
+        "actual_version": "4.0.0a3",
+        "base": null,
+        "branch": null,
+        "commit": "bc7cd62c9a7386aadc4c8a3aeab3a61b1fd33946",
+        "commits_from_version": [
+          "bc7cd62c9a7386aadc4c8a3aeab3a61b1fd33946"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-config",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-config"
+      }
+    },
+    "oarepo-dashboard": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.0.0",
+        "base": null,
+        "branch": "v9.0.0",
+        "commit": "d1fb30ead17efaee0d7b2cc64ed5708c8bef50c1",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-dashboard",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-dashboard"
+      },
+      "unpatched_reference": {
+        "actual_version": "10.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "816da19ed41b56684d9d3ca918e5c00364d7e7c5",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-dashboard",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-dashboard"
+      }
+    },
+    "oarepo-doi": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "8.0.1",
+        "base": null,
+        "branch": "v8.0.1",
+        "commit": "75d8e4864eb6a102e6a965b1d425374858c4f2f2",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-doi",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-doi"
+      },
+      "unpatched_reference": {
+        "actual_version": "9.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "70c528d5253d82f96cf2032b05d33a6287da4e10",
+        "commits_from_version": [
+          "943ae3044b87d10897f30d744e936977a40b1750",
+          "ad55f8d20c6628dbb288434effcfd6ab45f6cbe8",
+          "8aab002d04846df03cb35ffaeaaf1f4ae4240dee",
+          "d51030a197f2dac69e5450ec9f91b0738faf8f46",
+          "b81ddf815c98fe4bdcfcb2a40a090307e8c271d9",
+          "74b5d9d9da74e71b93dc1f9d33796e888b28dea5",
+          "a77c9e852d3ca17dddbd289eb2feef8ddccafb0f",
+          "70c528d5253d82f96cf2032b05d33a6287da4e10"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-doi",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-doi"
+      }
+    },
+    "oarepo-formats": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.1.0",
+        "base": null,
+        "branch": "v1.1.0",
+        "commit": "28e2fd14fa3ca62073a94f3e94434515bb4ae0d9",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-formats",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-formats"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "4755fb13c0d3189b9fc7ba20ce6be86263a69545",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-formats",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-formats"
+      }
+    },
+    "oarepo-glitchtip": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.3.1",
+        "base": null,
+        "branch": "v1.3.1",
+        "commit": "38ff23421cccce617db6d36e5d2ae70ee9dab609",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-glitchtip",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-glitchtip"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "20a962594ee613df0c4b62f2e08fba43e7419e6d",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-glitchtip",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-glitchtip"
+      }
+    },
+    "oarepo-kerberos": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "0.2.0",
+        "base": null,
+        "branch": "v0.2.0",
+        "commit": "e9cb183eeec98dedb35b40fcda39f1d949ab3645",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-kerberos",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-kerberos"
+      },
+      "unpatched_reference": {
+        "actual_version": "1.0.0a2",
+        "base": null,
+        "branch": null,
+        "commit": "df5f4f52d65c601e559f6ba4fd07547d361fb46f",
+        "commits_from_version": [
+          "df5f4f52d65c601e559f6ba4fd07547d361fb46f"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-kerberos",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-kerberos"
+      }
+    },
+    "oarepo-model": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.0",
+        "base": null,
+        "branch": "v7.0.0",
+        "commit": "498954ed7b59358fd8cb2dedb0e19d37b8241b19",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-model",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-model"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "adf2e7c3a9a1b85dfec375bd009fdfbedd0f3440",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-model",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-model"
+      }
+    },
+    "oarepo-oidc-einfra": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.1.0",
+        "base": null,
+        "branch": "v9.1.0",
+        "commit": "1b1053aa9bcfd4e896b3735869ab696efaf3c6b0",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-oidc-einfra",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-oidc-einfra"
+      },
+      "unpatched_reference": {
+        "actual_version": "10.0.0a2",
+        "base": null,
+        "branch": null,
+        "commit": "3542ae92187a7dde076ad856eee37d6ca65efef1",
+        "commits_from_version": [
+          "3542ae92187a7dde076ad856eee37d6ca65efef1"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-oidc-einfra",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-oidc-einfra"
+      }
+    },
+    "oarepo-previewer": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "1.0.2",
+        "base": null,
+        "branch": "v1.0.2",
+        "commit": "e7ab59e185e4ca36c10acf1c3d9e9d6347cec892",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-previewer",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-previewer"
+      },
+      "unpatched_reference": {
+        "actual_version": "2.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "412f0f906e631acee6abf7c81f10976b881dbb6c",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-previewer",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-previewer"
+      }
+    },
+    "oarepo-rdm": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "10.0.0",
+        "base": null,
+        "branch": "v10.0.0",
+        "commit": "ad7590af2b4db6feaaff14067bdea281f66234a6",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-rdm",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-rdm"
+      },
+      "unpatched_reference": {
+        "actual_version": "11.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "92d5c15e6973267daaf678ead21dc439339ae170",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-rdm",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-rdm"
+      }
+    },
+    "oarepo-related-resources": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.0",
+        "base": null,
+        "branch": "v7.0.0",
+        "commit": "8a593de0194a3234d4a45ecaa02ea25f0e248132",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-related-resources",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-related-resources"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "371f18688e75a3e30deec3827962e43d80141c68",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-related-resources",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-related-resources"
+      }
+    },
+    "oarepo-requests": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "11.0.0",
+        "base": null,
+        "branch": "v11.0.0",
+        "commit": "83dfadc9e433ed221eed1ac515c1cad36a0c11ae",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-requests",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-requests"
+      },
+      "unpatched_reference": {
+        "actual_version": "12.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "9713f5f4c1d3c2aad2bc94086fc9147f941687b0",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-requests",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-requests"
+      }
+    },
+    "oarepo-runtime": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "8.0.3",
+        "base": null,
+        "branch": "v8.0.3",
+        "commit": "8288c7d24d9128b99c1b34722cadd8cd4acae0f0",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-runtime",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-runtime"
+      },
+      "unpatched_reference": {
+        "actual_version": "9.0.0a3",
+        "base": null,
+        "branch": null,
+        "commit": "2b1aa09b1a901b284cf96713c3207dd7b358e8e8",
+        "commits_from_version": [
+          "2b1aa09b1a901b284cf96713c3207dd7b358e8e8"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-runtime",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-runtime"
+      }
+    },
+    "oarepo-theme": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "7.0.0",
+        "base": null,
+        "branch": "v7.0.0",
+        "commit": "4407ced809ea68a1dfcf955dce2e252d63ad56f2",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-theme",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-theme"
+      },
+      "unpatched_reference": {
+        "actual_version": "8.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "ac154217c1e7d318ed47a5591b9248d2ea024e16",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-theme",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-theme"
+      }
+    },
+    "oarepo-ui": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "14.2.1",
+        "base": null,
+        "branch": "v14.2.1",
+        "commit": "bc766f808e005c7cf7d613e5e02c5b6d64f878c6",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-ui",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ui"
+      },
+      "unpatched_reference": {
+        "actual_version": "15.0.0a5",
+        "base": null,
+        "branch": null,
+        "commit": "fa1a8035586ee517e63ba724e4400441ba8f3ad1",
+        "commits_from_version": [
+          "fa1a8035586ee517e63ba724e4400441ba8f3ad1"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-ui",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-ui"
+      }
+    },
+    "oarepo-vocabularies": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "11.0.0",
+        "base": null,
+        "branch": "v11.0.0",
+        "commit": "538759543da988e9c728b067df81c2f16a9f9352",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-vocabularies",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-vocabularies"
+      },
+      "unpatched_reference": {
+        "actual_version": "12.0.0a2",
+        "base": null,
+        "branch": null,
+        "commit": "d6c0aa5836059d104701bd57c4a636cd88ed3464",
+        "commits_from_version": [
+          "d6c0aa5836059d104701bd57c4a636cd88ed3464"
+        ],
+        "org": "oarepo",
+        "package": "oarepo-vocabularies",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-vocabularies"
+      }
+    },
+    "oarepo-workflows": {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "oarepo-reference-repo",
+          "oarepo-invenio-typing-stubs"
+        ],
+        "extras": [
+          "tests"
+        ],
+        "freeze": [],
+        "include": [
+          "oarepo-.*"
+        ],
+        "install": [],
+        "org": "oarepo",
+        "package_map": {},
+        "slow_packages": {},
+        "test": [
+          "./run.sh",
+          "test"
+        ]
+      },
+      "patched_reference": null,
+      "patches": [],
+      "reference": {
+        "actual_version": "9.0.0",
+        "base": null,
+        "branch": "v9.0.0",
+        "commit": "f660d6dabed86407d9b1d26f95adb33daefc3726",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-workflows",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-workflows"
+      },
+      "unpatched_reference": {
+        "actual_version": "10.0.0a1",
+        "base": null,
+        "branch": null,
+        "commit": "6923efa21da0928b2e77330248b4cd55adf119af",
+        "commits_from_version": [],
+        "org": "oarepo",
+        "package": "oarepo-workflows",
+        "pr": null,
+        "pr_info": null,
+        "repo": "oarepo-workflows"
+      }
+    }
+  },
+  "use_editable_installation": true,
+  "uv_executable": "uv",
+  "verbose": true
+}

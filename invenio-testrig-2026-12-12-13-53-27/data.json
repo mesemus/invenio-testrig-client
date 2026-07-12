@@ -1,0 +1,597 @@
+{
+  "config_name": "Invenio Testrig",
+  "patch_mode": "Pinned baseline (patches rebased on pinned version, unpatched are pinned version)",
+  "test_mode": "Test patched first, retry unpatched on failure",
+  "test_scope": "All packages",
+  "installation_mode": "Editable installation (development mode)",
+  "started_at": "2026-12-12 13:53:19 UTC",
+  "python_version": "3.14",
+  "last_updated": "2026-12-12 13:56:59 UTC",
+  "status": "Complete with Errors",
+  "status_class": "complete-errors",
+  "status_icon": "\u274c",
+  "completed": true,
+  "has_errors": true,
+  "packages": [
+    {
+      "info": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-ark",
+          "package": "oarepo-ark",
+          "branch": "v1.0.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+          "actual_version": "1.0.0",
+          "commits_from_version": []
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [
+            "./run.sh",
+            "test"
+          ],
+          "install": [],
+          "include": [
+            "oarepo-.*"
+          ],
+          "exclude": [
+            "oarepo-reference-repo",
+            "oarepo-invenio-typing-stubs"
+          ],
+          "package_map": {},
+          "extras": [
+            "tests"
+          ],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": {
+          "org": "oarepo",
+          "repo": "oarepo-ark",
+          "package": "oarepo-ark",
+          "branch": null,
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+          "actual_version": "1.0.0",
+          "commits_from_version": []
+        },
+        "patched_reference": null
+      },
+      "artefact_dir": "artifacts/oarepo-ark",
+      "patched": {
+        "status": "skipped",
+        "package": {
+          "reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": "v1.0.0",
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "github_entry": {
+            "_extra": {},
+            "org": "oarepo",
+            "test": [
+              "./run.sh",
+              "test"
+            ],
+            "install": [],
+            "include": [
+              "oarepo-.*"
+            ],
+            "exclude": [
+              "oarepo-reference-repo",
+              "oarepo-invenio-typing-stubs"
+            ],
+            "package_map": {},
+            "extras": [
+              "tests"
+            ],
+            "freeze": [],
+            "slow_packages": {},
+            "default_branch": null
+          },
+          "patches": [],
+          "unpatched_reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": null,
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "patched_reference": null
+        },
+        "dependencies": []
+      },
+      "original": {
+        "status": "failed",
+        "package": {
+          "reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": "v1.0.0",
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "github_entry": {
+            "_extra": {},
+            "org": "oarepo",
+            "test": [
+              "./run.sh",
+              "test"
+            ],
+            "install": [],
+            "include": [
+              "oarepo-.*"
+            ],
+            "exclude": [
+              "oarepo-reference-repo",
+              "oarepo-invenio-typing-stubs"
+            ],
+            "package_map": {},
+            "extras": [
+              "tests"
+            ],
+            "freeze": [],
+            "slow_packages": {},
+            "default_branch": null
+          },
+          "patches": [],
+          "unpatched_reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": null,
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "patched_reference": null
+        },
+        "dependencies": []
+      },
+      "has_patched_junit": false,
+      "has_original_junit": false
+    }
+  ],
+  "repository": {
+    "info": {
+      "reference": {
+        "org": "oarepo",
+        "repo": "oarepo-reference-repo",
+        "package": "oarepo-reference-repo",
+        "branch": "v14.0",
+        "pr": null,
+        "base": null,
+        "pr_info": null,
+        "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+        "actual_version": null,
+        "commits_from_version": [
+          "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+          "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+          "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+          "01297b5c9b630fc03e398f991ee2711fc71778bf"
+        ]
+      },
+      "github_entry": {
+        "_extra": {},
+        "org": "oarepo",
+        "test": [],
+        "install": [],
+        "include": [],
+        "exclude": [],
+        "package_map": {},
+        "extras": [],
+        "freeze": [],
+        "slow_packages": {},
+        "default_branch": null
+      },
+      "patches": [],
+      "unpatched_reference": null,
+      "patched_reference": null
+    },
+    "artefact_dir": "artifacts/repo",
+    "patched": {
+      "status": "skipped",
+      "package": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-reference-repo",
+          "package": "oarepo-reference-repo",
+          "branch": "v14.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+          "actual_version": null,
+          "commits_from_version": [
+            "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+            "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+            "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+            "01297b5c9b630fc03e398f991ee2711fc71778bf"
+          ]
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [],
+          "install": [],
+          "include": [],
+          "exclude": [],
+          "package_map": {},
+          "extras": [],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": null,
+        "patched_reference": null
+      },
+      "dependencies": []
+    },
+    "original": {
+      "status": "skipped",
+      "package": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-reference-repo",
+          "package": "oarepo-reference-repo",
+          "branch": "v14.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+          "actual_version": null,
+          "commits_from_version": [
+            "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+            "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+            "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+            "01297b5c9b630fc03e398f991ee2711fc71778bf"
+          ]
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [],
+          "install": [],
+          "include": [],
+          "exclude": [],
+          "package_map": {},
+          "extras": [],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": null,
+        "patched_reference": null
+      },
+      "dependencies": []
+    },
+    "has_patched_junit": false,
+    "has_original_junit": false
+  },
+  "repository_e2e": null,
+  "repository_audit": {
+    "info": {
+      "reference": {
+        "org": "oarepo",
+        "repo": "oarepo-reference-repo",
+        "package": "oarepo-reference-repo",
+        "branch": "v14.0",
+        "pr": null,
+        "base": null,
+        "pr_info": null,
+        "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+        "actual_version": null,
+        "commits_from_version": [
+          "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+          "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+          "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+          "01297b5c9b630fc03e398f991ee2711fc71778bf"
+        ]
+      },
+      "github_entry": {
+        "_extra": {},
+        "org": "oarepo",
+        "test": [],
+        "install": [],
+        "include": [],
+        "exclude": [],
+        "package_map": {},
+        "extras": [],
+        "freeze": [],
+        "slow_packages": {},
+        "default_branch": null
+      },
+      "patches": [],
+      "unpatched_reference": null,
+      "patched_reference": null
+    },
+    "artefact_dir": "artifacts/audit",
+    "patched": {
+      "status": "pending",
+      "package": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-reference-repo",
+          "package": "oarepo-reference-repo",
+          "branch": "v14.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+          "actual_version": null,
+          "commits_from_version": [
+            "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+            "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+            "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+            "01297b5c9b630fc03e398f991ee2711fc71778bf"
+          ]
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [],
+          "install": [],
+          "include": [],
+          "exclude": [],
+          "package_map": {},
+          "extras": [],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": null,
+        "patched_reference": null
+      },
+      "dependencies": []
+    },
+    "original": {
+      "status": "pending",
+      "package": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-reference-repo",
+          "package": "oarepo-reference-repo",
+          "branch": "v14.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "01297b5c9b630fc03e398f991ee2711fc71778bf",
+          "actual_version": null,
+          "commits_from_version": [
+            "e5e955daef1860e22d5fa7e6897d1406e214ac43",
+            "0bc70d6bb6a50127ccc162e7be9b104e337c879b",
+            "94a9dfb63fa1982cfac27daa4a3495138ecd0bee",
+            "01297b5c9b630fc03e398f991ee2711fc71778bf"
+          ]
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [],
+          "install": [],
+          "include": [],
+          "exclude": [],
+          "package_map": {},
+          "extras": [],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": null,
+        "patched_reference": null
+      },
+      "dependencies": []
+    },
+    "has_patched_junit": false,
+    "has_original_junit": false
+  },
+  "audit_vulnerabilities": [],
+  "regression_count": 0,
+  "still_failing_count": 1,
+  "total_packages_count": 1,
+  "patched_packages_count": 1,
+  "unpatched_packages_count": 0,
+  "ok_count": 0,
+  "packages_without_patches": [
+    {
+      "info": {
+        "reference": {
+          "org": "oarepo",
+          "repo": "oarepo-ark",
+          "package": "oarepo-ark",
+          "branch": "v1.0.0",
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+          "actual_version": "1.0.0",
+          "commits_from_version": []
+        },
+        "github_entry": {
+          "_extra": {},
+          "org": "oarepo",
+          "test": [
+            "./run.sh",
+            "test"
+          ],
+          "install": [],
+          "include": [
+            "oarepo-.*"
+          ],
+          "exclude": [
+            "oarepo-reference-repo",
+            "oarepo-invenio-typing-stubs"
+          ],
+          "package_map": {},
+          "extras": [
+            "tests"
+          ],
+          "freeze": [],
+          "slow_packages": {},
+          "default_branch": null
+        },
+        "patches": [],
+        "unpatched_reference": {
+          "org": "oarepo",
+          "repo": "oarepo-ark",
+          "package": "oarepo-ark",
+          "branch": null,
+          "pr": null,
+          "base": null,
+          "pr_info": null,
+          "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+          "actual_version": "1.0.0",
+          "commits_from_version": []
+        },
+        "patched_reference": null
+      },
+      "artefact_dir": "artifacts/oarepo-ark",
+      "patched": {
+        "status": "skipped",
+        "package": {
+          "reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": "v1.0.0",
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "github_entry": {
+            "_extra": {},
+            "org": "oarepo",
+            "test": [
+              "./run.sh",
+              "test"
+            ],
+            "install": [],
+            "include": [
+              "oarepo-.*"
+            ],
+            "exclude": [
+              "oarepo-reference-repo",
+              "oarepo-invenio-typing-stubs"
+            ],
+            "package_map": {},
+            "extras": [
+              "tests"
+            ],
+            "freeze": [],
+            "slow_packages": {},
+            "default_branch": null
+          },
+          "patches": [],
+          "unpatched_reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": null,
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "patched_reference": null
+        },
+        "dependencies": []
+      },
+      "original": {
+        "status": "failed",
+        "package": {
+          "reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": "v1.0.0",
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "github_entry": {
+            "_extra": {},
+            "org": "oarepo",
+            "test": [
+              "./run.sh",
+              "test"
+            ],
+            "install": [],
+            "include": [
+              "oarepo-.*"
+            ],
+            "exclude": [
+              "oarepo-reference-repo",
+              "oarepo-invenio-typing-stubs"
+            ],
+            "package_map": {},
+            "extras": [
+              "tests"
+            ],
+            "freeze": [],
+            "slow_packages": {},
+            "default_branch": null
+          },
+          "patches": [],
+          "unpatched_reference": {
+            "org": "oarepo",
+            "repo": "oarepo-ark",
+            "package": "oarepo-ark",
+            "branch": null,
+            "pr": null,
+            "base": null,
+            "pr_info": null,
+            "commit": "b98d4b8ae32f29f9dc677efef58e5f6e9900627b",
+            "actual_version": "1.0.0",
+            "commits_from_version": []
+          },
+          "patched_reference": null
+        },
+        "dependencies": []
+      },
+      "has_patched_junit": false,
+      "has_original_junit": false
+    }
+  ],
+  "patched_packages": [],
+  "packages_with_patched_dependencies": []
+}

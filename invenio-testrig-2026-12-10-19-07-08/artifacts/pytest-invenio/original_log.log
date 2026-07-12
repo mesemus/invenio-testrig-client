@@ -1,0 +1,247 @@
+ Image opensearchproject/opensearch:2.19.7 Pulling 
+ 7763bb854b64 Pulling fs layer 0B
+ f777f604962b Pulling fs layer 0B
+ b14c48cb507d Pulling fs layer 0B
+ b45ac39da3c5 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ ba911e142be4 Pulling fs layer 0B
+ 11c592228529 Pulling fs layer 0B
+ b14c48cb507d Downloading 3.146MB
+ 4f4fb700ef54 Already exists 0B
+ ba911e142be4 Download complete 0B
+ 7763bb854b64 Download complete 0B
+ f777f604962b Downloading 6.291MB
+ b45ac39da3c5 Download complete 0B
+ b14c48cb507d Downloading 14.68MB
+ 11c592228529 Download complete 0B
+ f777f604962b Downloading 24.12MB
+ b14c48cb507d Downloading 24.12MB
+ f777f604962b Downloading 32.51MB
+ b14c48cb507d Downloading 34.6MB
+ b14c48cb507d Downloading 44.04MB
+ f777f604962b Downloading 41.94MB
+ b14c48cb507d Downloading 54.57MB
+ f777f604962b Downloading 50.33MB
+ f777f604962b Downloading 61.87MB
+ b14c48cb507d Download complete 0B
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 66.06MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 83.89MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 94.37MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 99.61MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 113.2MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 118.5MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 129MB
+ b14c48cb507d Extracting 1B
+ f777f604962b Downloading 135.3MB
+ 11c592228529 Extracting 1B
+ b14c48cb507d Pull complete 0B
+ f777f604962b Downloading 151MB
+ b45ac39da3c5 Pull complete 0B
+ 11c592228529 Pull complete 0B
+ f777f604962b Downloading 151MB
+ f777f604962b Downloading 166.7MB
+ f777f604962b Downloading 177.2MB
+ f777f604962b Downloading 194MB
+ f777f604962b Downloading 200.3MB
+ f777f604962b Downloading 213.9MB
+ f777f604962b Downloading 224.4MB
+ f777f604962b Downloading 233.8MB
+ f777f604962b Downloading 243.3MB
+ f777f604962b Downloading 251.7MB
+ f777f604962b Downloading 264.2MB
+ f777f604962b Downloading 267.4MB
+ f777f604962b Downloading 281MB
+ f777f604962b Downloading 293.6MB
+ f777f604962b Downloading 300.9MB
+ f777f604962b Downloading 314.6MB
+ f777f604962b Downloading 324MB
+ f777f604962b Downloading 334.5MB
+ f777f604962b Downloading 334.5MB
+ f777f604962b Downloading 352.3MB
+ f777f604962b Downloading 359.7MB
+ f777f604962b Downloading 368.1MB
+ f777f604962b Downloading 383.8MB
+ f777f604962b Downloading 394.3MB
+ f777f604962b Downloading 401.6MB
+ f777f604962b Downloading 414.2MB
+ f777f604962b Downloading 423.6MB
+ f777f604962b Downloading 434.1MB
+ f777f604962b Downloading 435.2MB
+ f777f604962b Downloading 453MB
+ f777f604962b Downloading 464.5MB
+ f777f604962b Downloading 468.7MB
+ f777f604962b Downloading 484.4MB
+ f777f604962b Downloading 493.9MB
+ f777f604962b Downloading 502.3MB
+ f777f604962b Downloading 509.6MB
+ f777f604962b Downloading 519MB
+ f777f604962b Downloading 531.6MB
+ f777f604962b Downloading 537.9MB
+ f777f604962b Downloading 553.6MB
+ f777f604962b Downloading 564.1MB
+ f777f604962b Downloading 569.4MB
+ f777f604962b Downloading 584.1MB
+ f777f604962b Downloading 587.2MB
+ f777f604962b Downloading 602.9MB
+ f777f604962b Downloading 605MB
+ f777f604962b Downloading 620.8MB
+ f777f604962b Downloading 634.4MB
+ f777f604962b Downloading 638.6MB
+ f777f604962b Downloading 654.3MB
+ f777f604962b Downloading 663.7MB
+ f777f604962b Downloading 670MB
+ f777f604962b Downloading 683.7MB
+ f777f604962b Downloading 692.1MB
+ f777f604962b Downloading 703.6MB
+ f777f604962b Downloading 713MB
+ f777f604962b Downloading 724.6MB
+ f777f604962b Downloading 734MB
+ f777f604962b Downloading 738.2MB
+ f777f604962b Downloading 753.9MB
+ f777f604962b Downloading 764.4MB
+ f777f604962b Downloading 770.7MB
+ f777f604962b Downloading 777MB
+ f777f604962b Downloading 788.5MB
+ f777f604962b Downloading 796.9MB
+ f777f604962b Downloading 804.3MB
+ f777f604962b Downloading 822.1MB
+ f777f604962b Downloading 833.6MB
+ f777f604962b Downloading 837.8MB
+ f777f604962b Downloading 853.5MB
+ f777f604962b Downloading 864MB
+ f777f604962b Downloading 871.4MB
+ f777f604962b Downloading 883.9MB
+ f777f604962b Downloading 894.4MB
+ f777f604962b Downloading 903.9MB
+ f777f604962b Downloading 907MB
+ f777f604962b Downloading 923.8MB
+ f777f604962b Downloading 934.3MB
+ f777f604962b Downloading 938.5MB
+ f777f604962b Downloading 954.2MB
+ f777f604962b Downloading 963.6MB
+ f777f604962b Downloading 972MB
+ f777f604962b Downloading 980.4MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Downloading 981.2MB
+ f777f604962b Download complete 0B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 1B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 2B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 3B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 4B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ f777f604962b Extracting 5B
+ 4f4fb700ef54 Pull complete 0B
+ ba911e142be4 Pull complete 0B
+ 7763bb854b64 Pull complete 0B
+ f777f604962b Pull complete 0B
+ Image opensearchproject/opensearch:2.19.7 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-opensearch-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/pytest-invenio/original
+configfile: pyproject.toml
+testpaths: tests, pytest_invenio
+plugins: invenio-4.1.1, black-0.6.0, pycodestyle-2.5.0, platformdirs-4.14.10, flask-1.3.0, isort-4.0.0, github-actions-annotate-failures-0.4.3, pydocstyle-2.4.0, cov-7.1.0
+collected 48 items
+
+tests/conftest.py ...                                                    [  6%]
+tests/test_fixtures.py ..........................s......                 [ 75%]
+pytest_invenio/__init__.py ...                                           [ 81%]
+pytest_invenio/fixtures.py ...                                           [ 87%]
+pytest_invenio/plugin.py ...                                             [ 93%]
+pytest_invenio/user.py ...                                               [100%]
+
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/pytest-invenio/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name                         Stmts   Miss  Cover   Missing
+----------------------------------------------------------
+pytest_invenio/__init__.py       2      2     0%   498-500
+pytest_invenio/fixtures.py     330    330     0%   9-1115
+pytest_invenio/plugin.py        14     10    29%   16-57, 74-86
+pytest_invenio/user.py          91     91     0%   8-178
+----------------------------------------------------------
+TOTAL                          437    433     1%
+======================== 47 passed, 1 skipped in 34.41s ========================
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

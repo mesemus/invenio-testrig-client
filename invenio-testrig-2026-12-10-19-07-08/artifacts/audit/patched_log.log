@@ -1,0 +1,3 @@
+Installed 28 packages in 14ms
+WARNING:pip_audit._dependency_source.pip:pip-audit will run pip against /opt/hostedtoolcache/Python/3.14.10/x64/bin/python3.14, but you have a virtual environment loaded at /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/audited-repo/.venv. This may result in unintuitive audits, since your local environment will not be audited. You can forcefully override this behavior by setting PIPAPI_PYTHON_LOCATION to the location of your virtual environment's Python interpreter.
+No known vulnerabilities found
