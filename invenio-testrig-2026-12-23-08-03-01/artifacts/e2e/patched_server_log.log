@@ -1,0 +1,8 @@
+Installing granian into .venv ...
+Resolved 2 packages in 143ms
+Downloading granian (5.0MiB)
+ Downloaded granian
+Prepared 1 package in 71ms
+Installed 1 package in 2ms
+ + granian==2.8.10
+open /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/e2e/docker/mailpit.yml: no such file or directory

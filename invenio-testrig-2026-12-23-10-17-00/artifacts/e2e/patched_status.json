@@ -1,0 +1,41 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [],
+      "extras": [],
+      "freeze": [],
+      "include": [],
+      "install": [],
+      "org": "oarepo",
+      "package_map": {},
+      "slow_packages": {},
+      "test": []
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": null,
+      "base": null,
+      "branch": "master",
+      "commit": "81fd244b52269973d5f9e4ad3daf0e6155c30432",
+      "commits_from_version": [
+        "23ef074bf1d614492c1b9cff2a345930c85a2cf3",
+        "740398f56c66cd67419dad40199cb8e5ca2111cc",
+        "4647a98287e69ef1e7a1f920b445c4aa652eda29",
+        "58b46740bae649e2976f3297040c78eb473ca8b5",
+        "148d6cbeca2f3535e62d2c4fd1684a7697a89f2d",
+        "81fd244b52269973d5f9e4ad3daf0e6155c30432"
+      ],
+      "org": "oarepo",
+      "package": "inveniordm-reference-repo",
+      "pr": null,
+      "pr_info": null,
+      "repo": "inveniordm-reference-repo"
+    },
+    "unpatched_reference": null
+  },
+  "status": "failed"
+}

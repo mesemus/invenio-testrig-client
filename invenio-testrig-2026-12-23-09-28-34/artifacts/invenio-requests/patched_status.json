@@ -1,0 +1,81 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "16.2.0",
+      "base": null,
+      "branch": "v16.2.0",
+      "commit": "3af69ebb38120b8c4072018f5467606a1e0e4a4d",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-requests",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-requests"
+    },
+    "unpatched_reference": {
+      "actual_version": "16.2.0",
+      "base": null,
+      "branch": null,
+      "commit": "b1bffa4a68253162892d2d9f5b80f5a842a2827e",
+      "commits_from_version": [
+        "31baa13b8ec4d29c829885b8a53ee1a318793e27",
+        "2c1b4db930512be4356a4f37979d9f754d57904f",
+        "ab0e2c93ad7c9917c52383dc8bb5e05385aba9b6",
+        "bdb831ced77fe212ba661f519a89869e759b8725",
+        "fb73d264f4380ba92f8ff0e25f5f5e4b9d4d7347",
+        "254af2acbae4425aa66ca3b70314fd18ee1834aa",
+        "b1bffa4a68253162892d2d9f5b80f5a842a2827e"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-requests",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-requests"
+    }
+  },
+  "status": "skipped"
+}

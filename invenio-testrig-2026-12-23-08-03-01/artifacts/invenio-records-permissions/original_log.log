@@ -1,0 +1,456 @@
+ Image redis:7 Pulling 
+ Image postgres:18 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ 339b06beacc7 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 98b209074117 Pulling fs layer 0B
+ 12ad6027c75f Pulling fs layer 0B
+ 215dba4cc13a Pulling fs layer 0B
+ fc82f9a1a85f Pulling fs layer 0B
+ 4f533ded4139 Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ 95e67d9a68c4 Pulling fs layer 0B
+ 387ca713888d Pulling fs layer 0B
+ ada86e5bad4b Pulling fs layer 0B
+ 88d96af4dbb1 Pulling fs layer 0B
+ df96906c2f7d Pulling fs layer 0B
+ a71e8e796aa0 Pulling fs layer 0B
+ 9c1f5d46005a Pulling fs layer 0B
+ 873803346d99 Pulling fs layer 0B
+ b6c4ca832db2 Pulling fs layer 0B
+ cbdfa47d949d Pulling fs layer 0B
+ 1722ddc50835 Pulling fs layer 0B
+ 88fd012a6f18 Pulling fs layer 0B
+ 9d1f594c66dc Pulling fs layer 0B
+ fe7bbed45059 Pulling fs layer 0B
+ b14c48cb507d Pulling fs layer 0B
+ 0189f02e683f Pulling fs layer 0B
+ 46f4de2e4236 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ e5604524ac8c Pulling fs layer 0B
+ 339b06beacc7 Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ 9d1f594c66dc Download complete 0B
+ 215dba4cc13a Download complete 0B
+ b14c48cb507d Downloading 1.049MB
+ fc82f9a1a85f Download complete 0B
+ fe7bbed45059 Download complete 0B
+ 98b209074117 Download complete 0B
+ 12ad6027c75f Downloading 7.34MB
+ 4f533ded4139 Downloading 4.194MB
+ 95e67d9a68c4 Downloading 1.049MB
+ e5604524ac8c Download complete 0B
+ df96906c2f7d Download complete 0B
+ 387ca713888d Download complete 0B
+ ada86e5bad4b Downloading 9.437MB
+ 88d96af4dbb1 Download complete 0B
+ 9c1f5d46005a Download complete 0B
+ b6c4ca832db2 Download complete 0B
+ a71e8e796aa0 Downloading 1.049MB
+ 1722ddc50835 Download complete 0B
+ 88fd012a6f18 Download complete 0B
+ 12ad6027c75f Downloading 13.63MB
+ 95e67d9a68c4 Downloading 6.291MB
+ b5889e1d2257 Download complete 0B
+ 4f533ded4139 Downloading 9.437MB
+ 873803346d99 Download complete 0B
+ ada86e5bad4b Downloading 15.73MB
+ a71e8e796aa0 Downloading 6.443MB
+ cbdfa47d949d Downloading 4.194MB
+ 0189f02e683f Downloading 3.146MB
+ 46f4de2e4236 Downloading 3.146MB
+ b14c48cb507d Downloading 4.194MB
+ 2421cef28c0d Download complete 0B
+ 12ad6027c75f Download complete 0B
+ 4f533ded4139 Downloading 22.02MB
+ b14c48cb507d Downloading 6.291MB
+ 0189f02e683f Download complete 0B
+ 46f4de2e4236 Downloading 11.53MB
+ a71e8e796aa0 Download complete 0B
+ d2232ac1021a Download complete 0B
+ cbdfa47d949d Download complete 0B
+ 6bfeadd4b680 Downloading 4.194MB
+ 95e67d9a68c4 Downloading 11.53MB
+ ada86e5bad4b Downloading 28.31MB
+ 46f4de2e4236 Downloading 27.26MB
+ b14c48cb507d Downloading 9.437MB
+ 4f533ded4139 Download complete 0B
+ 6bfeadd4b680 Download complete 0B
+ 95e67d9a68c4 Downloading 16.78MB
+ ada86e5bad4b Downloading 44.04MB
+ 4f533ded4139 Extracting 1B
+ ada86e5bad4b Downloading 54.53MB
+ 95e67d9a68c4 Downloading 22.02MB
+ 46f4de2e4236 Downloading 45.09MB
+ b14c48cb507d Downloading 11.53MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Downloading 26.21MB
+ ada86e5bad4b Downloading 66.06MB
+ b14c48cb507d Downloading 14.68MB
+ 46f4de2e4236 Downloading 62.91MB
+ 4f533ded4139 Extracting 1B
+ b14c48cb507d Downloading 16.78MB
+ 46f4de2e4236 Downloading 79.69MB
+ 95e67d9a68c4 Download complete 0B
+ ada86e5bad4b Downloading 77.59MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 19.92MB
+ 46f4de2e4236 Downloading 96.47MB
+ ada86e5bad4b Downloading 90.18MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 115.3MB
+ b14c48cb507d Downloading 22.02MB
+ ada86e5bad4b Downloading 100.7MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ ada86e5bad4b Downloading 111.1MB
+ b14c48cb507d Downloading 24.12MB
+ 46f4de2e4236 Downloading 134.2MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 27.26MB
+ 46f4de2e4236 Downloading 152MB
+ ada86e5bad4b Downloading 121.4MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 29.36MB
+ 46f4de2e4236 Downloading 175.1MB
+ ada86e5bad4b Download complete 0B
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 32.51MB
+ 46f4de2e4236 Downloading 199.2MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 220.2MB
+ b14c48cb507d Downloading 34.6MB
+ 4f533ded4139 Extracting 1B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 37.75MB
+ 46f4de2e4236 Downloading 240.1MB
+ 4f533ded4139 Extracting 2B
+ 95e67d9a68c4 Extracting 1B
+ b14c48cb507d Downloading 39.85MB
+ 46f4de2e4236 Downloading 264.2MB
+ 4f533ded4139 Extracting 2B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 285.2MB
+ b14c48cb507d Downloading 41.94MB
+ 4f533ded4139 Extracting 2B
+ 95e67d9a68c4 Extracting 1B
+ 46f4de2e4236 Downloading 308.3MB
+ b14c48cb507d Downloading 45.09MB
+ 4f533ded4139 Extracting 2B
+ b14c48cb507d Downloading 45.09MB
+ 46f4de2e4236 Downloading 311.4MB
+ 95e67d9a68c4 Extracting 2B
+ 4f533ded4139 Pull complete 0B
+ 95e67d9a68c4 Extracting 2B
+ 46f4de2e4236 Downloading 334.5MB
+ b14c48cb507d Downloading 50.33MB
+ 215dba4cc13a Pull complete 0B
+ 98b209074117 Pull complete 0B
+ 12ad6027c75f Extracting 1B
+ 95e67d9a68c4 Extracting 2B
+ b14c48cb507d Downloading 52.43MB
+ 46f4de2e4236 Downloading 353.4MB
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Download complete 0B
+ 46f4de2e4236 Downloading 373.3MB
+ 88d96af4dbb1 Pull complete 0B
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Extracting 1B
+ a71e8e796aa0 Extracting 1B
+ 95e67d9a68c4 Pull complete 0B
+ 46f4de2e4236 Downloading 390.1MB
+ 12ad6027c75f Extracting 1B
+ b14c48cb507d Extracting 1B
+ a71e8e796aa0 Extracting 1B
+ 46f4de2e4236 Downloading 408.9MB
+ 12ad6027c75f Pull complete 0B
+ b14c48cb507d Extracting 1B
+ 88fd012a6f18 Extracting 1B
+ a71e8e796aa0 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ 339b06beacc7 Pull complete 0B
+ fc82f9a1a85f Pull complete 0B
+ 46f4de2e4236 Downloading 428.9MB
+ Image redis:7 Pulled 
+ b14c48cb507d Extracting 1B
+ 88fd012a6f18 Pull complete 0B
+ cbdfa47d949d Extracting 1B
+ 46f4de2e4236 Downloading 449.8MB
+ b14c48cb507d Extracting 1B
+ cbdfa47d949d Extracting 1B
+ 46f4de2e4236 Downloading 472.9MB
+ cbdfa47d949d Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 496MB
+ cbdfa47d949d Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 519MB
+ 387ca713888d Pull complete 0B
+ 9c1f5d46005a Pull complete 0B
+ 873803346d99 Pull complete 0B
+ cbdfa47d949d Pull complete 0B
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 542.1MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 567.3MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 591.4MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 614.5MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 637.5MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 661.7MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 684.7MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 706.7MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 729.8MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 756MB
+ ada86e5bad4b Extracting 1B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 779.1MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 800.1MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 822.1MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 2B
+ 46f4de2e4236 Downloading 845.2MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 869.3MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 894.4MB
+ b14c48cb507d Extracting 3B
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 915.4MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 939.5MB
+ b14c48cb507d Extracting 3B
+ ada86e5bad4b Extracting 2B
+ 46f4de2e4236 Downloading 962.6MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 979.4MB
+ ada86e5bad4b Extracting 2B
+ b14c48cb507d Pull complete 0B
+ 46f4de2e4236 Downloading 1GB
+ ada86e5bad4b Extracting 3B
+ 0189f02e683f Extracting 1B
+ 46f4de2e4236 Downloading 1.021GB
+ 0189f02e683f Extracting 1B
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.042GB
+ fe7bbed45059 Pull complete 0B
+ ada86e5bad4b Extracting 3B
+ 0189f02e683f Pull complete 0B
+ 46f4de2e4236 Downloading 1.068GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.097GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 3B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 4B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 4B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 4B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Extracting 4B
+ 46f4de2e4236 Downloading 1.1GB
+ ada86e5bad4b Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ b6c4ca832db2 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ b6c4ca832db2 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ b6c4ca832db2 Extracting 1B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ b6c4ca832db2 Pull complete 0B
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Download complete 0B
+ df96906c2f7d Pull complete 0B
+ 1722ddc50835 Pull complete 0B
+ 46f4de2e4236 Extracting 1B
+ Image postgres:18 Pulled 
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 4f4fb700ef54 Pull complete 0B
+ 9d1f594c66dc Extracting 1B
+ e5604524ac8c Pull complete 0B
+ 46f4de2e4236 Pull complete 0B
+ 9d1f594c66dc Pull complete 0B
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-redis-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.11, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-records-permissions/original
+configfile: pyproject.toml
+testpaths: tests, invenio_records_permissions
+plugins: mock-3.17.0, invenio-4.1.1, pycodestyle-2.5.0, cov-7.1.0, pydocstyle-2.4.0, platformdirs-4.16.0, github-actions-annotate-failures-0.4.3, flask-1.3.0, black-0.6.0, isort-4.0.0
+collected 89 items
+::warning file=workdir/tests/invenio-records-permissions/original/tests/test_permissions_base.py,line=24::cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_permissions_base.py)
+
+tests/conftest.py ...                                                    [  3%]
+tests/test_composite_generator.py ...........                            [ 15%]
+tests/test_generators.py .................                               [ 34%]
+tests/test_invenio_records_permissions.py ....                           [ 39%]
+tests/test_permissions_base.py .......                                   [ 47%]
+tests/test_record_permission_policy.py ........                          [ 56%]
+tests/test_same_as_generator.py ............                             [ 69%]
+invenio_records_permissions/__init__.py ...                              [ 73%]
+invenio_records_permissions/api.py ...                                   [ 76%]
+invenio_records_permissions/config.py ...                                [ 79%]
+invenio_records_permissions/errors.py ...                                [ 83%]
+invenio_records_permissions/ext.py ...                                   [ 86%]
+invenio_records_permissions/generators.py ...                            [ 89%]
+invenio_records_permissions/policies/__init__.py ...                     [ 93%]
+invenio_records_permissions/policies/base.py ...                         [ 96%]
+invenio_records_permissions/policies/records.py ...                      [100%]
+
+=============================== warnings summary ===============================
+tests/test_permissions_base.py:24
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-records-permissions/original/tests/test_permissions_base.py:24: PytestCollectionWarning: cannot collect test class 'TestPermissionPolicy' because it has a __init__ constructor (from: tests/test_permissions_base.py)
+    class TestPermissionPolicy(BasePermissionPolicy):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/invenio-records-permissions/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.11-final-0 _______________
+
+Name                                               Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------
+invenio_records_permissions/__init__.py                4      0   100%
+invenio_records_permissions/api.py                     6      0   100%
+invenio_records_permissions/config.py                  2      0   100%
+invenio_records_permissions/errors.py                  1      0   100%
+invenio_records_permissions/ext.py                    14      0   100%
+invenio_records_permissions/generators.py            145      2    99%   178, 275
+invenio_records_permissions/policies/__init__.py       2      0   100%
+invenio_records_permissions/policies/base.py          44      0   100%
+invenio_records_permissions/policies/records.py       31      7    77%   25, 40-44, 93
+--------------------------------------------------------------------------------
+TOTAL                                                249      9    96%
+======================== 89 passed, 1 warning in 7.89s =========================
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-postgresql-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

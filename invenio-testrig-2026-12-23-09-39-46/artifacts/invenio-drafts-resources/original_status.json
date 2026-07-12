@@ -1,0 +1,81 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "12.0.0",
+      "base": null,
+      "branch": "v12.0.0",
+      "commit": "48c639218cf63752c0e76ad9c166b2c000f940fa",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-drafts-resources",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-drafts-resources"
+    },
+    "unpatched_reference": {
+      "actual_version": "12.0.0",
+      "base": null,
+      "branch": null,
+      "commit": "5813cb2838ef03075029fd3dd43aceff10b7c62c",
+      "commits_from_version": [
+        "a765f1880f71e764529ad6f830b6eac4c3d7855e",
+        "9afddcabb7301b7f6540dbecf271ded01da829c1",
+        "7e94dcacdf31da648641137661233455678b0151",
+        "886a5f44a629dbbd5a68307c74e7ea0e4604cdae",
+        "d191126e6b7d67d09ab9a25730d6487691027d8f",
+        "0f34812ff13dd5ad74b4aee8edc8f1aeef9d2c3e",
+        "5813cb2838ef03075029fd3dd43aceff10b7c62c"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-drafts-resources",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-drafts-resources"
+    }
+  },
+  "status": "success"
+}

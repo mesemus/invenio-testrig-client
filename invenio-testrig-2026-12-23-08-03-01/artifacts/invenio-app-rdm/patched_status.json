@@ -1,0 +1,92 @@
+{
+  "dependencies": [],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "15.0.0b10.dev0",
+      "base": null,
+      "branch": "v15.0.0b10.dev0",
+      "commit": "44d9241e3ca89df3e90ebba5d9339bae1509cef7",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-app-rdm",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-app-rdm"
+    },
+    "unpatched_reference": {
+      "actual_version": "15.0.0b10.dev0",
+      "base": null,
+      "branch": null,
+      "commit": "f6c00aa916f8bda16a6325c305c1aa748b130469",
+      "commits_from_version": [
+        "375da61203b8e7918d2fc74ead375c57be184490",
+        "ee8b7654bdbbee198b3399b83eada40240ce46ee",
+        "ce674d9a51e1561d818d0294ee1824d39a877eca",
+        "c530fd003e9acbdd69232236872de420e5642a8f",
+        "353b8aecd18b7bedcab11e535e8767eef2fd9faa",
+        "6efab3514430970266d27bffc95bd14afc7afef5",
+        "039ad5ace08987410247b38d54623cae58764c64",
+        "01e9ed4e7cb633c87894d37f86ddb6dd145ac61c",
+        "1a73512a2775556e6adb5d8df16ae2af0eb0d98a",
+        "df349262f9cfc26b2c9515307689152eacaf93de",
+        "33702381b884f3216128951bbe3151002dfc2152",
+        "cff194859d356cfbb697fc1fa74500319d6240ca",
+        "09bb43daf419460883f40166c69a154c9c0e3b71",
+        "7708e9573e347b1cd74407dd55f406591deb024c",
+        "71f7fcd81ede97c397831ae102c4e307329e0126",
+        "96e6d6f2c9db3ac82a136eeb3d1f7080eafdc1d4",
+        "28e392d9def0c296f898d0eef599ccabee7e9b3a",
+        "f6c00aa916f8bda16a6325c305c1aa748b130469"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-app-rdm",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-app-rdm"
+    }
+  },
+  "status": "skipped"
+}
