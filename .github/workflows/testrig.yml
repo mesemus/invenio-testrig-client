@@ -87,6 +87,11 @@ on:
         required: false
         type: boolean
         default: true
+      skip-audit:
+        description: "Skip auditing the installed repository packages with pip-audit"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write # Required for pushing reports to the repository
@@ -116,3 +121,4 @@ jobs:
       ignore-uv-lock: ${{ inputs.ignore-uv-lock }}
       slow-test-splitting: ${{ inputs.slow-test-splitting }}
       use-editable-installation: ${{ inputs.use-editable-installation }}
+      skip-audit: ${{ inputs.skip-audit }}
