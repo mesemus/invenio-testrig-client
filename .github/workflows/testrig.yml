@@ -92,6 +92,10 @@ on:
         required: false
         type: boolean
         default: false
+      pytest-opts:
+        description: "Extra pytest options per package, e.g. pkg:-x other-pkg:\"-k 'not slow' -v\""
+        required: false
+        type: string
 
 permissions:
   contents: write # Required for pushing reports to the repository
@@ -122,3 +126,4 @@ jobs:
       slow-test-splitting: ${{ inputs.slow-test-splitting }}
       use-editable-installation: ${{ inputs.use-editable-installation }}
       skip-audit: ${{ inputs.skip-audit }}
+      pytest-opts: ${{ inputs.pytest-opts }}
